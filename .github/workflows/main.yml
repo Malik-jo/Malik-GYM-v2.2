@@ -23,11 +23,10 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
 
-      - name: Build Debug APK
+      - name: Prepare www folder and Build APK
         run: |
-          APP_DIR=$(dirname "$(find . -maxdepth 3 -name package.json | head -n 1)")
-          echo "Building in: $APP_DIR"
-          cd "$APP_DIR"
+          mkdir -p www
+          cp index.html malik.jpg www/
           npm install
           npx cap add android
           npx cap sync android
@@ -39,4 +38,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: Malik-GYM-apk
-          path: "**/android/app/build/outputs/apk/debug/app-debug.apk"
+          path: android/app/build/outputs/apk/debug/app-debug.apk
