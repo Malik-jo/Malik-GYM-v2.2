@@ -1,0 +1,1644 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Malik GYM — نظام القوة والالتزام</title>
+<meta name="theme-color" content="#0A0F1A">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{
+  --bg:#0A0F1A;
+  --bg2:#0F172A;
+  --card:#111827;
+  --bd:#1E293B;
+  --em:#10B981;
+  --em2:#059669;
+  --em-soft:rgba(16,185,129,.14);
+  --a:#F59E0B;
+  --r:#EF4444;
+  --t:#F1F5F9;
+  --m:#94A3B8;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--t);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;font-size:16px;line-height:1.5;font-variant-numeric:tabular-nums;-webkit-tap-highlight-color:transparent}
+main{padding:14px 14px 160px;max-width:520px;margin:auto}
+.c{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:14px;margin:0 0 12px;box-shadow:0 1px 0 rgba(255,255,255,.04) inset}
+h2{font-size:21px;margin:4px 0 12px;font-weight:700}
+h3{font-size:16px;margin:0 0 6px;font-weight:700}
+.m{color:var(--m);font-size:12.5px}
+button{font-family:inherit;background:var(--em);color:#042F2E;border:0;border-radius:12px;padding:10px 14px;font-size:15px;font-weight:700;min-height:46px;cursor:pointer;transition:transform .08s ease,opacity .15s}
+button:active{transform:scale(.98)}
+button.s{background:#162033;border:1px solid #26334D;color:#E2E8F0}
+button.g{background:var(--em2);color:#ECFDF5}
+button.r{background:#7F1D1D;color:#FECACA}
+button.o{background:transparent;border:1px solid var(--em);color:var(--em)}
+input,select{font-family:inherit;background:#0B1220;border:1px solid var(--bd);color:var(--t);border-radius:10px;padding:8px 10px;width:100%;min-height:48px;font-size:16px;font-variant-numeric:tabular-nums}
+input:focus,select:focus{outline:1.5px solid var(--em);border-color:var(--em)}
+input[type=number]{direction:ltr;text-align:center}
+.row{display:flex;gap:8px;align-items:center}
+.row>*{flex:1}
+.row>button.n{flex:0 0 48px;padding:8px 0}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:rgba(10,15,26,.92);backdrop-filter:blur(10px);border-top:1px solid var(--bd);padding-bottom:env(safe-area-inset-bottom,0px);z-index:5}
+nav button{flex:1;background:none!important;border:0!important;color:var(--m)!important;border-radius:0;padding:8px 0;min-height:58px;font-size:11px;font-weight:600;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}
+nav button.on{color:var(--em)!important}
+.top{position:sticky;top:0;background:rgba(10,15,26,.94);backdrop-filter:blur(8px);padding:10px 0;z-index:4;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(30,41,59,.6);margin-bottom:10px}
+#rb{position:fixed;bottom:14px;left:12px;right:12px;background:linear-gradient(160deg,#0F1D2E,#0B1522);border:1.5px solid var(--em);border-radius:18px;padding:12px;display:none;flex-direction:column;gap:8px;z-index:7;max-width:496px;margin:auto;box-shadow:0 12px 32px rgba(0,0,0,.65)}
+#rb b.tm{font-size:26px;color:var(--em);text-align:center;min-width:74px}
+.dhikr-box{background:var(--em-soft);border:1px solid rgba(16,185,129,.35);border-radius:14px;padding:10px;text-align:center}
+.dhikr-btn{width:100%;min-height:54px;background:var(--em);color:#042F2E;font-size:16px;border-radius:12px;margin-top:6px;display:flex;align-items:center;justify-content:center;gap:10px;padding:8px 12px;line-height:1.35}
+.ss{border-inline-start:3px solid var(--a);padding-inline-start:8px}
+.bd{display:inline-block;background:var(--em-soft);color:var(--em);border:1px solid rgba(16,185,129,.35);border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700}
+.big{font-size:28px;font-weight:700;text-align:center;color:var(--t)}
+.nx{outline:2px solid var(--em);outline-offset:3px;border-radius:10px}
+.sd input{opacity:.5}
+.sh{display:flex;gap:8px;text-align:center;font-size:11px;color:var(--m);margin-top:10px}
+.sh span{flex:1}
+.sh span:first-child,.sh span:last-child{flex:0 0 48px}
+.ico{width:20px;height:20px;vertical-align:-4px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-inline:4px 2px}
+.pill-row{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin:6px 0}
+.pill{flex:0 0 auto;min-height:36px;padding:6px 12px;font-size:13px;border-radius:999px;background:#162033;color:var(--m);border:1px solid var(--bd)}
+.pill.on{background:var(--em);color:#042F2E;border-color:var(--em)}
+.avatar{width:78px;height:78px;border-radius:50%;object-fit:cover;object-position:center 60%;border:2.5px solid var(--em);background:#0B1220;display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--em);flex-shrink:0}
+.field-box{display:flex;flex-direction:column;gap:4px}
+.field-box label{font-size:12px;color:var(--m);font-weight:600;text-align:center}
+.timer-card{background:#0B1220;border:1px solid var(--bd);border-radius:14px;padding:12px;margin:10px 0;text-align:center}
+.pbar{height:8px;background:#1E293B;border-radius:999px;overflow:hidden;margin-top:8px}
+.pbar>div{height:100%;background:var(--em);width:0%;transition:width .25s linear,background .2s}
+#lock-scr{position:fixed;inset:0;background:var(--bg);z-index:99;display:none;flex-direction:column;align-items:center;justify-content:center;padding:24px}
+</style>
+</head>
+<body>
+
+<div id="lock-scr">
+  <div class="c" style="max-width:360px;width:100%;text-align:center">
+    <div style="color:var(--em);margin-bottom:8px" id="lk-ico"></div>
+    <h3>Malik GYM — البيانات مشفرة</h3>
+    <div class="m" style="margin-bottom:12px">أدخل رمز PIN لفك تشفير سجلاتك المحلية</div>
+    <input id="pin-in" type="password" inputmode="numeric" maxlength="8" placeholder="••••" style="text-align:center;font-size:22px;letter-spacing:6px">
+    <button style="width:100%;margin-top:10px" onclick="unlockApp()">فتح التطبيق</button>
+    <div id="pin-err" class="m" style="color:#F87171;margin-top:8px"></div>
+  </div>
+</div>
+
+<main id="app"></main>
+
+<div id="rb">
+  <div id="rn" style="width:100%;text-align:center;font-size:13px;color:var(--m)"></div>
+  <div id="rdh" class="dhikr-box" style="display:none"></div>
+  <div class="row">
+    <button class="s" onclick="rA(-15)">-15 ث</button>
+    <b class="tm" id="rt">0:00</b>
+    <button class="s" onclick="rA(15)">+15 ث</button>
+    <button class="g" onclick="rS()">تخطي</button>
+  </div>
+</div>
+
+<nav id="nv"></nav>
+
+<script>
+// ========== 1. CRYPTO & PRIVACY LAYER (AES-GCM 256-bit) ==========
+const CRYPTO = {
+  key: null,
+  enc: new TextEncoder(),
+  dec: new TextDecoder(),
+  b64: b => btoa(String.fromCharCode(...new Uint8Array(b))),
+  ub64: s => Uint8Array.from(atob(s), c => c.charCodeAt(0)),
+  async getDeviceKey() {
+    let raw = localStorage.getItem('gym_dk');
+    if (!raw) {
+      const rnd = crypto.getRandomValues(new Uint8Array(32));
+      raw = this.b64(rnd);
+      localStorage.setItem('gym_dk', raw);
+    }
+    return crypto.subtle.importKey('raw', this.ub64(raw), { name: 'AES-GCM' }, false, ['encrypt', 'decrypt']);
+  },
+  async derivePinKey(pin, saltB64) {
+    const salt = saltB64 ? this.ub64(saltB64) : crypto.getRandomValues(new Uint8Array(16));
+    const base = await crypto.subtle.importKey('raw', this.enc.encode(pin), 'PBKDF2', false, ['deriveKey']);
+    const key = await crypto.subtle.deriveKey(
+      { name: 'PBKDF2', salt, iterations: 120000, hash: 'SHA-256' },
+      base,
+      { name: 'AES-GCM', length: 256 },
+      false,
+      ['encrypt', 'decrypt']
+    );
+    return { key, salt: this.b64(salt) };
+  },
+  async encryptObj(obj, customKey) {
+    const k = customKey || this.key || (this.key = await this.getDeviceKey());
+    const iv = crypto.getRandomValues(new Uint8Array(12));
+    const ct = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, k, this.enc.encode(JSON.stringify(obj)));
+    return { enc: 1, iv: this.b64(iv), ct: this.b64(ct) };
+  },
+  async decryptObj(pack, customKey) {
+    if (!pack || !pack.enc) return pack;
+    const k = customKey || this.key || (this.key = await this.getDeviceKey());
+    const pt = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: this.ub64(pack.iv) }, k, this.ub64(pack.ct));
+    return JSON.parse(this.dec.decode(pt));
+  }
+};
+
+// ========== 2. ANONYMOUS TELEMETRY (OPT-IN / ZERO PII) ==========
+const TELEMETRY_URL = 'https://malik-gym-v2-default-rtdb.asia-southeast1.firebasedatabase.app/events.json';
+function trackEvent(type, meta = {}) {
+  try {
+    if (S && S.st && S.st.tel === 0) return;
+    let uid = localStorage.getItem('gym_anon_id');
+    const isNew = !uid;
+    if (!uid) {
+      uid = (crypto.randomUUID ? crypto.randomUUID() : Math.random().toString(36).slice(2)) + '-' + Date.now();
+      localStorage.setItem('gym_anon_id', uid);
+    }
+    const q = JSON.parse(localStorage.getItem('gym_tel_q') || '[]');
+    if (isNew) q.push({ ev: 'install', uid, ts: Date.now(), v: '2.1' });
+    const today = td();
+    if (localStorage.getItem('gym_dau') !== today) {
+      localStorage.setItem('gym_dau', today);
+      q.push({ ev: 'dau', uid, day: today, v: '2.1' });
+    }
+    if (type) q.push({ ev: type, uid, ts: Date.now(), meta });
+    localStorage.setItem('gym_tel_q', JSON.stringify(q.slice(-50)));
+    if (TELEMETRY_URL && navigator.onLine && q.length) {
+      fetch(TELEMETRY_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(q) })
+        .then(r => { if (r.ok) localStorage.removeItem('gym_tel_q'); }).catch(() => {});
+    }
+  } catch (_) {}
+}
+window.addEventListener('error', e => trackEvent('crash', { msg: String(e.message || '').slice(0, 120), line: e.lineno }));
+
+// ========== 3. ICONS & HELPERS ==========
+const IC = {
+  home: '<path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/>',
+  list: '<rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4h6v3H9zM9 12h6M9 16h4"/>',
+  user: '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/>',
+  chart: '<path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/>',
+  tools: '<path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/>',
+  clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  book: '<path d="M4 4h12a3 3 0 013 3v13H7a3 3 0 01-3-3z"/>',
+  flame: '<path d="M12 3c1 4 5 5 5 10a5 5 0 01-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-9z"/>',
+  down: '<path d="M12 4v16M6 14l6 6 6-6"/>',
+  zap: '<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',
+  trophy: '<path d="M8 4h8v5a4 4 0 01-8 0zM8 6H4v1a4 4 0 004 4M16 6h4v1a4 4 0 01-4 4M12 13v4M8 21h8M10 17h4"/>',
+  lock: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/>',
+  shield: '<path d="M12 2l8 4v6c0 5.5-3.8 10.7-8 12-4.2-1.3-8-6.5-8-12V6l8-4z"/>',
+  share: '<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/>',
+  sparkles: '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3z"/>'
+};
+const ico = (n, z = 20) => `<svg class="ico" style="width:${z}px;height:${z}px" viewBox="0 0 24 24">${IC[n] || ''}</svg>`;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const td = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+const fm = s => { s = Math.max(0, Math.round(s)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
+const e1 = (w, r) => w * (1 + r / 30);
+
+// ========== 4. EXERCISE LIBRARY (GYM / HOME / MINIMAL) ==========
+const RAW_LIB = `Bench Press|ضغط صدر بالبار|الصدر|بار|gym|5|7|180|r
+Incline Dumbbell Press|ضغط صدر مائل دمبل|الصدر|دمبل|home|6|8|150|r
+Dumbbell Bench Press|ضغط صدر بالدمبل|الصدر|دمبل|home|6|10|150|r
+Decline Bench Press|ضغط صدر سفلي|الصدر|بار|gym|6|8|150|r
+Cable Fly|فلاي بالكابل|الصدر|كابل|gym|10|15|75|r
+Pec Deck|بيك ديك|الصدر|جهاز|gym|10|15|75|r
+Chest Dips|غطس للصدر|الصدر|وزن الجسم|home|6|10|120|bw
+Push-ups|ضغط أرضي|الصدر|وزن الجسم|bw|10|20|60|o
+Diamond Push-ups|ضغط ضيق للترايسبس والصدر|الصدر|وزن الجسم|bw|8|15|60|o
+Resistance Band Chest Press|ضغط صدر بالأستيك|الصدر|أستيك|home|12|15|60|o
+Chest-Supported Dumbbell Row|تجديف دمبل على بنش مائل|الظهر|دمبل|home|6|8|150|r
+Barbell Row|تجديف بالبار|الظهر|بار|gym|6|8|150|r
+One-Arm Dumbbell Row|تجديف دمبل بذراع|الظهر|دمبل|home|8|10|90|r
+Lat Pulldown|سحب الظهر العريض|الظهر|كابل|gym|8|10|90|r
+Seated Cable Row|تجديف بالكابل جلوساً|الظهر|كابل|gym|8|10|90|r
+Weighted Pull-ups|عقلة بوزن|الظهر|عقلة|home|5|8|180|bw
+Pull-ups|عقلة|الظهر|عقلة|home|5|10|150|bw
+Chin-ups|عقلة قبضة عكسية|الظهر|عقلة|home|5|10|150|bw
+Inverted Row|تجديف أفقي تحت البار/الطاولة|الظهر|وزن الجسم|bw|8|15|75|o
+Resistance Band Row|تجديف بالأستيك|الظهر|أستيك|home|12|15|60|o
+Deadlift|رفعة ميتة|الظهر|بار|gym|3|5|240|r
+Seated Shoulder Press|دفع الكتف بالجهاز|الكتف|جهاز|gym|6|8|90|r
+Overhead Press|ضغط كتف واقفاً بالبار|الكتف|بار|gym|5|8|150|r
+Dumbbell Shoulder Press|ضغط كتف بالدمبل|الكتف|دمبل|home|6|10|120|r
+Arnold Press|أرنولد برس|الكتف|دمبل|home|8|12|90|r
+Single-Arm Cable Lateral Raise|رفرفة جانبي بالكابل|الكتف|كابل|gym|12|15|60|r
+Dumbbell Lateral Raise|رفرفة جانبي بالدمبل|الكتف|دمبل|home|12|15|60|r
+Pike Push-ups|ضغط كتف بوزن الجسم|الكتف|وزن الجسم|bw|8|12|75|o
+Face Pulls|سحب للوجه|الكتف الخلفي|كابل|gym|12|15|60|r
+Reverse Pec Deck|بيك ديك عكسي|الكتف الخلفي|جهاز|gym|12|15|60|r
+Rear Delt Fly|رفرفة خلفي بالدمبل|الكتف الخلفي|دمبل|home|12|15|60|r
+Tricep Pushdown|ترايسبس بالكابل|الترايسبس|كابل|gym|8|10|60|r
+Overhead Cable Tricep Extension|ترايسبس فوق الرأس بالكابل|الترايسبس|كابل|gym|8|10|60|r
+Skull Crushers|سكل كراشر بالبار|الترايسبس|بار|gym|8|10|90|r
+Dumbbell Overhead Extension|تمديد فوق الرأس بالدمبل|الترايسبس|دمبل|home|8|12|75|r
+Bench Dips|غطس ترايسبس على كرسي|الترايسبس|وزن الجسم|bw|10|15|60|o
+Barbell Bicep Curl|بايسبس بالبار|البايسبس|بار|gym|6|8|60|r
+Incline DB Curl|بايسبس دمبل مائل|البايسبس|دمبل|home|8|12|60|r
+Hammer Curl|هامر كيرل|البايسبس|دمبل|home|8|12|60|r
+Preacher Curl|بريتشر كيرل|البايسبس|جهاز|gym|8|12|60|r
+Cable Curl|بايسبس بالكابل|البايسبس|كابل|gym|10|12|60|r
+Leg Press|الدفع بالأرجل|الفخذ الأمامي|جهاز|gym|6|8|180|r
+Back Squat|سكوات بالبار|الفخذ الأمامي|بار|gym|5|8|180|r
+Front Squat|سكوات أمامي|الفخذ الأمامي|بار|gym|6|8|180|r
+Hack Squat|هاك سكوات|الفخذ الأمامي|جهاز|gym|8|10|150|r
+Bulgarian Split Squat|سكوات بلغاري|الفخذ الأمامي|دمبل|home|8|10|120|r
+Goblet Squat|جوبلت سكوات بالدمبل|الفخذ الأمامي|دمبل|home|10|12|90|r
+Walking Lunges|اندفاع بالمشي|الفخذ الأمامي|دمبل|home|10|12|90|r
+Bodyweight Squat|سكوات حر بالبيت|الفخذ الأمامي|وزن الجسم|bw|15|25|60|o
+Box Jumps|قفز فوق الصندوق|الفخذ الأمامي|وزن الجسم|bw|5|8|90|o
+Seated Leg Curl|ثني الساقين جلوساً|الفخذ الخلفي|جهاز|gym|8|10|120|r
+Lying Leg Curl|ثني الساقين نائماً|الفخذ الخلفي|جهاز|gym|8|12|90|r
+Romanian Deadlift|رفعة رومانية|الفخذ الخلفي|بار|gym|8|10|150|r
+Dumbbell RDL|رفعة رومانية بالدمبل|الفخذ الخلفي|دمبل|home|8|12|120|r
+Sliding Leg Curl|ثني الساقين على الأرض|الفخذ الخلفي|وزن الجسم|bw|10|15|60|o
+Barbell Hip Thrust|هيب ثراست بالبار|الورك والخلفيات|بار|gym|8|10|150|r
+Single-Leg Glute Bridge|جسر الورك بساق واحدة|الورك والخلفيات|وزن الجسم|bw|12|15|60|o
+Standing Calf Raise|سمانة واقفاً|السمانة|جهاز|gym|12|15|60|r
+Single-Leg Calf Raise|سمانة بساق واحدة على درجة|السمانة|وزن الجسم|bw|15|20|45|o
+Kneeling Cable Crunch|شد البطن بالكابل|الجذع|كابل|gym|10|12|75|r
+Standing Cable Twist / Pallof Press|التواء بالكابل|الجذع|كابل|gym|12|12|45|r
+Hanging Leg Raise|رفع الأرجل معلقاً|الجذع|عقلة|home|10|15|60|o
+Plank|بلانك (ثواني)|الجذع|وزن الجسم|bw|45|60|45|t
+Bicycle Crunches|طحن البطن بالبيت|الجذع|وزن الجسم|bw|15|25|45|o
+Farmer's Walk|مشية المزارع (ثواني)|الساعد|دمبل|home|40|40|60|t
+Wrist Curls + Dead Hang|لف المعصم + تعلق|الساعد|عقلة|home|8|12|60|o`;
+
+const LIB = RAW_LIB.split('\n').map(l => {
+  const [n, ar, m, q, env, a, b, rs, ty] = l.split('|');
+  return { n, ar, m, q, env, a: +a, b: +b, rs: +rs, ty: ty || 'r' };
+});
+const MU = {};
+LIB.forEach(l => MU[l.n] = l.m);
+
+// ========== 5. DEFAULT TEMPLATES & SMART SPLIT BUILDER ==========
+const E = (n, ar, s, a, b, w, rs, g, ty) => ({ n, ar, s, a, b, w, rs, g: g || '', ty: ty || 'r' });
+const T = [
+  { n: 'Anterior A', x: [E('Bench Press','الرفع بالبار للصدر',3,5,7,50,180),E('Leg Press','الدفع بالأرجل',3,6,8,160,180),E('Seated Shoulder Press','دفع الكتف بالجهاز',3,6,8,60,60,'B'),E('Kneeling Cable Crunch','شد البطن بالكابل',3,10,12,26,75,'B'),E('Tricep Pushdown','ترايسبس بالكابل',3,8,10,48,45,'C'),E('Single-Arm Cable Lateral Raise','رفرفة جانبي بالكابل',3,12,15,15,60,'C')] },
+  { n: 'Posterior A', x: [E('Chest-Supported Dumbbell Row','تجديف دمبل على بنش مائل',3,6,8,110,180),E('Seated Leg Curl','ثني الساقين جلوساً',3,8,10,130,120),E('Lat Pulldown','سحب الظهر العريض',3,8,10,66,60,'B'),E('Standing Calf Raise','سمانة واقفاً',3,12,12,40,75,'B'),E('Barbell Bicep Curl','بايسبس بالبار',3,6,8,52,45,'C'),E('Face Pulls','سحب للوجه',3,12,15,60,60,'C'),E("Farmer's Walk",'مشية المزارع (ثواني)',3,40,40,40,60,'','t')] },
+  { n: 'Anterior B', x: [E('Box Jumps','قفز فوق الصندوق',3,5,5,0,90,'','o'),E('Incline Dumbbell Press','صدر مائل دمبل',3,6,8,40,180),E('Bulgarian Split Squat','سكوات بلغاري',3,8,10,130,120),E('Overhead Cable Tricep Extension','ترايسبس فوق الرأس بالكابل',3,8,10,60,45,'B'),E('Single-Arm Cable Lateral Raise','رفرفة جانبي بالكابل',3,12,15,15,60,'B'),E('Standing Cable Twist / Pallof Press','التواء بالكابل',3,12,12,30,45)] },
+  { n: 'Posterior B', x: [E('Weighted Pull-ups','عقلة بوزن',3,5,8,0,180,'','bw'),E('Barbell Hip Thrust','هيب ثراست بالبار',3,8,10,25,150),E('Seated Cable Row','تجديف بالكابل جلوساً',3,8,10,54,60,'B'),E('Standing Calf Raise','سمانة واقفاً',3,12,12,40,75,'B'),E('Incline DB Curl','بايسبس دمبل مائل',3,8,12,48,45,'C'),E('Face Pulls','سحب للوجه',3,12,15,60,60,'C'),E('Wrist Curls + Dead Hang','لف المعصم + تعلق',2,8,12,0,60,'','o')] }
+];
+const BASE = JSON.parse(JSON.stringify(T));
+
+function exFromLib(n, envPref = 'all') {
+  let l = LIB.find(x => x.n === n);
+  if (l && envPref !== 'all') {
+    const ok = envPref === 'bw' ? l.env === 'bw' : (l.env === 'bw' || l.env === 'home');
+    if (!ok) {
+      const alt = LIB.find(x => x.m === l.m && (envPref === 'bw' ? x.env === 'bw' : (x.env === 'bw' || x.env === 'home')));
+      if (alt) l = alt;
+    }
+  }
+  if (l) return { n: l.n, ar: l.ar, s: 3, a: l.a, b: l.b, w: 0, rs: l.rs, g: '', ty: l.ty };
+  const b = BASE.flatMap(t => t.x).find(e => e.n === n);
+  return b ? { ...b } : null;
+}
+
+const SPLIT_DEFS = {
+  ap: {
+    name: 'Anterior / Posterior',
+    days: [
+      ['Anterior A', ['Bench Press','Leg Press','Seated Shoulder Press','Kneeling Cable Crunch','Tricep Pushdown','Single-Arm Cable Lateral Raise']],
+      ['Posterior A', ['Chest-Supported Dumbbell Row','Seated Leg Curl','Lat Pulldown','Standing Calf Raise','Barbell Bicep Curl','Face Pulls']],
+      ['Anterior B', ['Incline Dumbbell Press','Bulgarian Split Squat','Overhead Cable Tricep Extension','Single-Arm Cable Lateral Raise','Plank']],
+      ['Posterior B', ['Weighted Pull-ups','Barbell Hip Thrust','Seated Cable Row','Standing Calf Raise','Incline DB Curl','Face Pulls']]
+    ]
+  },
+  ul: {
+    name: 'Upper / Lower',
+    days: [
+      ['Upper A', ['Bench Press','Barbell Row','Dumbbell Shoulder Press','Lat Pulldown','Tricep Pushdown','Barbell Bicep Curl']],
+      ['Lower A', ['Back Squat','Romanian Deadlift','Leg Press','Seated Leg Curl','Standing Calf Raise','Hanging Leg Raise']],
+      ['Upper B', ['Incline Dumbbell Press','Pull-ups','Dumbbell Lateral Raise','Seated Cable Row','Skull Crushers','Hammer Curl']],
+      ['Lower B', ['Barbell Hip Thrust','Bulgarian Split Squat','Seated Leg Curl','Standing Calf Raise','Plank']]
+    ]
+  },
+  ppl: {
+    name: 'Push / Pull / Legs (PPL)',
+    days: [
+      ['Push (دفع)', ['Bench Press','Incline Dumbbell Press','Dumbbell Shoulder Press','Dumbbell Lateral Raise','Tricep Pushdown','Overhead Cable Tricep Extension']],
+      ['Pull (سحب)', ['Weighted Pull-ups','Barbell Row','Seated Cable Row','Face Pulls','Barbell Bicep Curl','Hammer Curl']],
+      ['Legs (أرجل)', ['Back Squat','Romanian Deadlift','Leg Press','Seated Leg Curl','Standing Calf Raise','Hanging Leg Raise']]
+    ]
+  },
+  arnold: {
+    name: 'Arnold Split',
+    days: [
+      ['صدر وظهر', ['Bench Press','Barbell Row','Incline Dumbbell Press','Lat Pulldown','Cable Fly','Seated Cable Row']],
+      ['كتف وذراع', ['Dumbbell Shoulder Press','Dumbbell Lateral Raise','Face Pulls','Barbell Bicep Curl','Skull Crushers','Hammer Curl']],
+      ['أرجل وبطن', ['Back Squat','Romanian Deadlift','Bulgarian Split Squat','Seated Leg Curl','Standing Calf Raise','Plank']]
+    ]
+  },
+  fb: {
+    name: 'Full Body (جسم كامل)',
+    days: [
+      ['Full Body A', ['Back Squat','Bench Press','Barbell Row','Dumbbell Shoulder Press','Plank']],
+      ['Full Body B', ['Deadlift','Incline Dumbbell Press','Pull-ups','Bulgarian Split Squat','Dumbbell Lateral Raise']],
+      ['Full Body C', ['Leg Press','Dumbbell Bench Press','One-Arm Dumbbell Row','Romanian Deadlift','Hammer Curl']]
+    ]
+  }
+};
+
+function buildAdaptiveSplit(splitKey, daysPerWeek, envPref) {
+  const def = SPLIT_DEFS[splitKey] || SPLIT_DEFS.ap;
+  let templates = def.days.map(([dn, list]) => ({
+    n: dn,
+    x: list.map(exName => exFromLib(exName, envPref)).filter(Boolean)
+  }));
+  if (splitKey === 'fb' && daysPerWeek === 2) templates = templates.slice(0, 2);
+  if (splitKey === 'ul' && daysPerWeek === 2) templates = templates.slice(0, 2);
+  return { title: `${def.name} (${daysPerWeek} أيام/أسبوع)`, daysPerWeek, envPref, templates };
+}
+
+// ========== 6. EXPANDED DHIKR ENGINE (12 AUTHENTIC ADHKAR) ==========
+const DHIKR_LIST = [
+  { id: 'subhan', text: 'سبحان الله', short: 'سبحان الله' },
+  { id: 'hamd', text: 'الحمد لله', short: 'الحمد لله' },
+  { id: 'akbar', text: 'الله أكبر', short: 'الله أكبر' },
+  { id: 'tahlil', text: 'لا إله إلا الله', short: 'لا إله إلا الله' },
+  { id: 'istighfar', text: 'أستغفر الله العظيم وأتوب إليه', short: 'الاستغفار' },
+  { id: 'salat', text: 'اللهم صلِّ وسلم على نبينا محمد', short: 'الصلاة على النبي ﷺ' },
+  { id: 'bihamdih', text: 'سبحان الله وبحمده', short: 'سبحان الله وبحمده' },
+  { id: 'azim', text: 'سبحان الله العظيم', short: 'سبحان الله العظيم' },
+  { id: 'hawqala', text: 'لا حول ولا قوة إلا بالله', short: 'الحوقلة' },
+  { id: 'wahdah', text: 'لا إله إلا الله وحده لا شريك له', short: 'التوحيد' },
+  { id: 'hasbi', text: 'حسبي الله لا إله إلا هو عليه توكلت', short: 'حسبي الله' },
+  { id: 'rabb', text: 'رب اغفر لي وتب عليّ إنك أنت التواب الرحيم', short: 'الدعاء بالمغفرة' }
+];
+let curDhikrIdx = 0;
+
+function tapDhikr() {
+  if (!act) return;
+  act.dh = act.dh || {};
+  const d = DHIKR_LIST[curDhikrIdx];
+  act.dh[d.id] = (act.dh[d.id] || 0) + 1;
+  vib(25);
+  renderRestDhikr();
+  psv();
+}
+function nextDhikr() {
+  curDhikrIdx = (curDhikrIdx + 1) % DHIKR_LIST.length;
+  renderRestDhikr();
+}
+function pickDhikrModal() {
+  dlg(`<h3>اختر الذكر المفضل</h3>` + DHIKR_LIST.map((d, idx) =>
+    `<button class="${idx === curDhikrIdx ? '' : 's'}" style="width:100%;margin-top:6px;text-align:right;font-size:14px" onclick="curDhikrIdx=${idx};cl();renderRestDhikr()">${d.text} ${(act && act.dh && act.dh[d.id]) ? `(${act.dh[d.id]})` : ''}</button>`
+  ).join(''));
+}
+function renderRestDhikr() {
+  const box = document.getElementById('rdh');
+  if (!box) return;
+  if (S.st && S.st.dh === 0) { box.style.display = 'none'; return; }
+  box.style.display = 'block';
+  const d = DHIKR_LIST[curDhikrIdx];
+  const cnt = (act && act.dh && act.dh[d.id]) || 0;
+  const tot = act && act.dh ? Object.values(act.dh).reduce((a, b) => a + b, 0) : 0;
+  box.innerHTML = `
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:6px">
+      <span class="m" style="color:var(--em)">استثمر راحتك في الذكر</span>
+      <div style="display:flex;gap:4px">
+        <button class="s" style="min-height:30px;padding:2px 8px;font-size:12px" onclick="pickDhikrModal()">القائمة</button>
+        <button class="s" style="min-height:30px;padding:2px 8px;font-size:12px" onclick="nextDhikr()">التالي ↻</button>
+      </div>
+    </div>
+    <button class="dhikr-btn" onclick="tapDhikr()">
+      <span>${d.text}</span>
+      <span style="background:rgba(4,47,46,.22);padding:2px 10px;border-radius:999px;font-size:15px">${cnt}</span>
+    </button>
+    <div class="m" style="margin-top:4px">إجمالي أذكار الجلسة: <b>${tot}</b></div>
+  `;
+}
+function formatDhikrSummary(dh) {
+  if (!dh) return '';
+  const parts = DHIKR_LIST.filter(d => dh[d.id] > 0).map(d => `${d.short} (${dh[d.id]})`);
+  return parts.length ? parts.join(' · ') : '';
+}
+
+// ========== 7. STATE & INDEXEDDB ==========
+const DEV_DEFAULT = {
+  name: 'مالك يوسف',
+  role: 'Content creator, video editor, and whiteboard animator',
+  bio: 'تم تصميم وتطوير تطبيق Malik GYM ليجمع بين التتبع العلمي للتدريب وحماية خصوصيتك الكاملة على جهازك.',
+  link: 'https://link.gettap.co/Malikjo',
+  img: 'malik.jpg'
+};
+
+let S, tab = 't', act = null, rest = null, wl = null, tick = null, rI = null, tm = null;
+let libOn = 0, hv = 0, lq = '', lm = '', lenv = 'all';
+let PH = [], XI = {}, USER_AVATAR = '', DEV_AVATAR = '', _xn = '', ALT = [], rdv = { s: 0, e: 0, w: 0 };
+
+const D0 = {
+  h: [], nx: 0, bd: [], dy: {}, w: {},
+  st: { snd: 1, vb: 1, wl: 1, dh: 1, tel: 1 },
+  rtCfg: { w: 180, r: 60, n: 3 },
+  dev: { ...DEV_DEFAULT }
+};
+
+const idb = () => new Promise(r => {
+  const q = indexedDB.open('gym', 3);
+  q.onupgradeneeded = () => {
+    const d = q.result;
+    if (!d.objectStoreNames.contains('k')) d.createObjectStore('k');
+    if (!d.objectStoreNames.contains('p')) d.createObjectStore('p');
+  };
+  q.onsuccess = () => r(q.result);
+});
+
+async function ld() {
+  const d = await idb();
+  return new Promise(r => {
+    const g = d.transaction('k').objectStore('k').get('s');
+    g.onsuccess = async () => {
+      try { r(await CRYPTO.decryptObj(g.result)); }
+      catch (_) { r('LOCKED'); }
+    };
+  });
+}
+
+async function sv() {
+  const d = await idb();
+  const payload = await CRYPTO.encryptObj(S);
+  d.transaction('k', 'readwrite').objectStore('k').put(payload, 's');
+}
+
+const pput = (k, v) => idb().then(d => new Promise(r => { const t = d.transaction('p', 'readwrite'); t.objectStore('p').put(v, k); t.oncomplete = r; }));
+const pdel = k => idb().then(d => new Promise(r => { const t = d.transaction('p', 'readwrite'); t.objectStore('p').delete(k); t.oncomplete = r; }));
+function loadPh() {
+  return idb().then(d => new Promise(r => {
+    const s = d.transaction('p').objectStore('p'), a = s.getAll(), k = s.getAllKeys();
+    s.transaction.oncomplete = () => {
+      PH = []; XI = {}; USER_AVATAR = ''; DEV_AVATAR = '';
+      k.result.forEach((key, i) => {
+        if (key.startsWith('v:')) PH.push(a.result[i]);
+        else if (key.startsWith('x:')) XI[key.slice(2)] = a.result[i];
+        else if (key === 'u:avatar') USER_AVATAR = a.result[i];
+        else if (key === 'd:avatar') DEV_AVATAR = a.result[i];
+      });
+      PH.sort((x, y) => x.id - y.id);
+      r();
+    };
+  }));
+}
+
+// ========== 8. AUDIO, VIBRATION & DIALOGS ==========
+let ac;
+function beep(f = 880, d = .25) {
+  if (S.st && S.st.snd === 0) return;
+  try {
+    ac = ac || new AudioContext();
+    const o = ac.createOscillator(), g = ac.createGain();
+    o.frequency.value = f; g.gain.value = .2;
+    o.connect(g); g.connect(ac.destination);
+    o.start(); o.stop(ac.currentTime + d);
+  } catch (_) {}
+}
+const vib = p => !(S.st && S.st.vb === 0) && navigator.vibrate && navigator.vibrate(p);
+
+function dlg(h) {
+  cl();
+  const d = document.createElement('div');
+  d.id = 'dg';
+  d.style.cssText = 'position:fixed;inset:0;background:rgba(2,6,23,.82);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;z-index:12;padding:18px';
+  d.innerHTML = `<div class="c" style="max-width:430px;width:100%;line-height:1.7;max-height:86vh;overflow:auto;margin:0">${h}<button class="s" style="margin-top:10px;width:100%" onclick="cl()">إغلاق</button></div>`;
+  document.body.appendChild(d);
+}
+function cl() { const d = document.getElementById('dg'); d && d.remove(); }
+function ask(q, d, cb) {
+  window._cb = cb;
+  dlg(`${q}<input id="ai" type="number" inputmode="decimal" value="${d}" style="margin-top:8px"><button style="margin-top:8px;width:100%" onclick="_cb(+ai.value||0);cl()">حفظ</button>`);
+}
+
+// ========== 9. NAVIGATION & RENDER ==========
+function psv() { S.act = act ? JSON.parse(JSON.stringify(act)) : null; sv(); }
+function go(t) { tab = t; libOn = 0; hv = 0; R(); }
+function R() {
+  nv.innerHTML = act ? '' : [
+    ['t', ico('home') + 'الرئيسية'],
+    ['p', ico('list') + 'البرامج'],
+    ['b', ico('user') + 'الجسم'],
+    ['a', ico('chart') + 'التحليلات'],
+    ['o', ico('tools') + 'الأدوات']
+  ].map(([k, l]) => `<button class="${tab === k ? 'on' : ''}" onclick="go('${k}')">${l}</button>`).join('');
+  app.innerHTML = act ? VA() : { t: VT, p: VP, b: VB, a: VN, o: VO }[tab]();
+  if (tab === 'o' && !act) updateRoundTimerDOM();
+  if (act || S.act) psv();
+}
+
+// ========== 10. HOME VIEW ==========
+function prev(n) {
+  for (let i = S.h.length - 1; i >= 0; i--) {
+    const x = S.h[i].ex.find(y => y.n === n);
+    if (x && !S.h[i].dl) return x.sets;
+  }
+  return null;
+}
+function ready(e) {
+  const p = prev(e.n);
+  return p && p.length && p.every(s => +s.r >= e.b && e.b > 0) && e.ty === 'r';
+}
+const bwNow = () => { const b = [...S.bd].sort((a, c) => a.d < c.d ? -1 : 1).at(-1); return b ? b.w : 0; };
+function pr() {
+  const m = {};
+  S.h.forEach(h => h.ex.forEach(x => x.ty !== 't' && x.sets.forEach(s => {
+    if (s.d && s.t !== 'W' && (+s.w > 0 || x.ty === 'bw') && +s.r > 0) {
+      const v = e1(+s.w + (x.ty === 'bw' ? bwNow() : 0), +s.r);
+      if (!m[x.n] || v > m[x.n]) m[x.n] = v;
+    }
+  })));
+  return Object.entries(m).map(([n, v]) => ({ n, v })).sort((a, b) => b.v - a.v);
+}
+const bkDue = () => (S.h.length || S.bd.length || PH.length) && (!S.bk || Date.now() - new Date(S.bk) > 12096e5);
+
+function VT() {
+  if (hv) return VHs();
+  pg();
+  const curProg = S.pgs[S.ap];
+  const t = T[S.nx] || T[0];
+  const prs = pr();
+  const wk = S.h.filter(h => Date.now() - new Date(h.date) < 6048e5).length;
+  const days = [...Array(28)].map((_, i) => {
+    const d = new Date(Date.now() - (27 - i) * 864e5).toISOString().slice(0, 10);
+    return `<span style="display:inline-block;width:11px;height:11px;margin:1px;border-radius:3px;background:${S.h.some(h => h.date === d) ? 'var(--em)' : 'var(--bd)'}"></span>`;
+  }).join('');
+  const dy = S.dy[td()] || {};
+
+  return `
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+      <b style="font-size:20px;color:var(--em)" dir="ltr">Malik GYM</b>
+      <div style="display:flex;gap:6px">
+        <button class="s" style="min-height:38px;padding:4px 10px;font-size:13px" onclick="hv=1;R()">${ico('clock', 16)} السجل (${S.h.length})</button>
+        <button class="s" style="min-height:38px;padding:4px 10px;font-size:13px" onclick="showDevModal()">${ico('shield', 16)} المطوّر</button>
+      </div>
+    </div>
+    ${bkDue() ? `<div class="c" style="border-color:var(--a)"><div class="m">مر أكثر من 14 يوماً على آخر نسخة احتياطية.</div><button class="s" style="margin-top:6px" onclick="go('o')">خذ نسخة الآن</button></div>` : ''}
+    <div class="c">
+      <div class="row">
+        <div>
+          <div class="m">${esc(curProg.n)}</div>
+          <h3 style="margin-top:2px;font-size:18px">${esc(t.n)}</h3>
+        </div>
+        <span class="bd">${t.x.length} تمارين</span>
+      </div>
+      <div class="row" style="margin-top:10px">
+        <button onclick="start(${S.nx})">ابدأ التمرينة</button>
+        <button class="s" onclick="start(-1)">تمرينة حرة</button>
+      </div>
+      <div class="row" style="margin-top:8px">
+        <button class="${S.dl ? 'g' : 's'}" onclick="S.dl=!S.dl;sv();R()">${S.dl ? 'Deload مفعّل (-15%)' : 'تفعيل Deload'}</button>
+        <button class="s" onclick="quickHomeSwap()">وضع البيت السريع</button>
+      </div>
+    </div>
+    <div class="c">
+      <h3>متابعة اليوم</h3>
+      <div class="row">
+        <div><div class="m">بروتين (جم)</div><div class="big">${dy.p || 0}</div></div>
+        <div><div class="m">ماء (أكواب)</div><div class="big">${dy.wt || 0}</div></div>
+        <div><div class="m">خطوات</div><div class="big">${dy.st || 0}</div></div>
+      </div>
+      <div class="row" style="margin-top:8px">
+        <button class="s" onclick="ask('جرام بروتين؟',30,v=>ad('p',v))">+ بروتين</button>
+        <button class="s" onclick="ad('wt',1)">+ كوب</button>
+        <button class="s" onclick="ask('خطوات؟',1000,v=>ad('st',v))">+ خطوات</button>
+        <button class="${dy.cr ? 'g' : 's'}" onclick="ad('cr',1,1)">كرياتين</button>
+      </div>
+    </div>
+    <div class="c"><h3>التزام 28 يوم</h3>${days}<div class="m" style="margin-top:4px">تمارين آخر 7 أيام: <b>${wk}</b> ${curProg.days ? `/ الهدف ${curProg.days} أيام` : ''}</div></div>
+    <div class="c">
+      <h3>أرقام قياسية (1RM تقديري) <button class="s" style="min-height:28px;padding:2px 8px" onclick="inf('e')">i</button></h3>
+      ${prs.length ? prs.slice(0, 6).map(p => `<div class="row" style="margin:4px 0"><span dir="ltr">${esc(p.n)}</span><span style="text-align:left;color:var(--em);font-weight:700">${p.v.toFixed(1)} كجم</span></div>`).join('') : '<div class="m">ابدأ أول تمرينة لتظهر أرقامك هنا</div>'}
+    </div>`;
+}
+function ad(k, v, tg) { const d = S.dy[td()] = S.dy[td()] || {}; d[k] = tg ? (d[k] ? 0 : 1) : (d[k] || 0) + v; sv(); R(); }
+
+function quickHomeSwap() {
+  const t = T[S.nx] || T[0];
+  const homeEx = t.x.map(e => {
+    const cur = LIB.find(l => l.n === e.n);
+    if (cur && (cur.env === 'bw' || cur.env === 'home')) return { ...e };
+    const alt = LIB.find(l => l.m === MU[e.n] && (l.env === 'bw' || l.env === 'home'));
+    return alt ? { n: alt.n, ar: alt.ar, s: e.s, a: alt.a, b: alt.b, w: 0, rs: alt.rs, g: e.g, ty: alt.ty } : { ...e };
+  });
+  act = { i: -1, rd: null, dh: {}, sts: Date.now(), start: Date.now(), t: t.n + ' (منزلي)', ex: homeEx.map(e => ({ ...e, sets: [...Array(e.s)].map(() => ({ w: 0, r: '', d: 0, t: 'N' })) })) };
+  tk(); R();
+}
+
+// ========== 11. PROGRAMS & SMART LIBRARY ==========
+function pg() {
+  if (!S.pgs) {
+    S.pgs = [{ n: 'Anterior / Posterior — 3 أيام', days: 3, env: 'gym', t: null, nx: 0 }];
+    S.ap = 0;
+  }
+}
+const savT = () => { S.tp = JSON.parse(JSON.stringify(T)); sv(); };
+
+function VP() {
+  if (libOn) return VL();
+  pg();
+  return `
+    <h2>البرامج والمكتبة</h2>
+    <div class="c">
+      <h3>البرنامج النشط</h3>
+      <select onchange="sw(+this.value)">${S.pgs.map((p, j) => `<option value="${j}" ${j === S.ap ? 'selected' : ''}>${esc(p.n)}</option>`).join('')}</select>
+      <div class="row" style="margin-top:8px">
+        <button onclick="openSplitWizard()">+ معالج البرامج الذكي</button>
+        <button class="s" style="flex:0 0 auto" onclick="rp()">✎</button>
+        <button class="s" style="flex:0 0 auto" onclick="dp()">حذف</button>
+      </div>
+    </div>
+    <button class="s" style="width:100%;margin-bottom:12px" onclick="libOn=1;R()">${ico('book')} تصفح مكتبة التمارين (${LIB.length} تمرين: جيم / بيت / وزن جسم)</button>
+    ${T.map((t, i) => `
+      <div class="c">
+        <div class="row"><h3>${esc(t.n)}</h3><button class="s" style="flex:0 0 auto;min-height:36px" onclick="rn(${i})">✎ اسم</button></div>
+        ${t.x.map((e, k) => `
+          <div class="${e.g ? 'ss' : ''}" style="margin:8px 0;padding-bottom:6px;border-bottom:1px solid rgba(30,41,59,.5)">
+            ${xi(e.n)}
+            <b dir="ltr">${esc(e.n)}</b>
+            <div class="m">${esc(e.ar)} — ${e.s}×${e.a}${e.b > e.a ? '–' + e.b : ''} — ${S.w[e.n] ?? e.w} كجم</div>
+            <div style="margin-top:4px">
+              <button class="s" style="min-height:34px;padding:4px 10px;font-size:13px" onclick="ed(${i},${k})">تعديل</button>
+              <button class="s" style="min-height:34px;padding:4px 10px;font-size:13px" onclick="mv(${i},${k},-1)">↑</button>
+              <button class="s" style="min-height:34px;padding:4px 10px;font-size:13px" onclick="mv(${i},${k},1)">↓</button>
+            </div>
+          </div>
+        `).join('')}
+        <div class="row" style="margin-top:8px">
+          <button onclick="start(${i})">ابدأ</button>
+          <button class="s" onclick="cx(${i})">+ مخصص</button>
+          <button class="s" onclick="dt(${i})">حذف اليوم</button>
+        </div>
+      </div>
+    `).join('')}
+    <button class="s" style="width:100%" onclick="nt()">+ إضافة يوم تدريبي</button>`;
+}
+
+function openSplitWizard() {
+  dlg(`
+    <h3>معالج إنشاء البرنامج الذكي</h3>
+    <div class="m">اختر نظام التدريب ومكان التمرين وعدد أيامك في الأسبوع، وسيتكيف الجدول تلقائياً:</div>
+    <label class="m" style="display:block;margin-top:10px">نظام التقسيم (Split)</label>
+    <select id="wz-sp">
+      <option value="ap">Anterior / Posterior (أمامي / خلفي)</option>
+      <option value="ul">Upper / Lower (علوي / سفلي)</option>
+      <option value="ppl">Push / Pull / Legs (دفع / سحب / أرجل)</option>
+      <option value="arnold">Arnold Split (صدر وظهر / كتف وذراع / أرجل)</option>
+      <option value="fb">Full Body (جسم كامل)</option>
+    </select>
+    <label class="m" style="display:block;margin-top:10px">عدد أيام التدريب في الأسبوع</label>
+    <select id="wz-dy">
+      <option value="2">يومان في الأسبوع</option>
+      <option value="3" selected>3 أيام في الأسبوع</option>
+      <option value="4">4 أيام في الأسبوع</option>
+      <option value="5">5 أيام في الأسبوع</option>
+      <option value="6">6 أيام في الأسبوع</option>
+    </select>
+    <label class="m" style="display:block;margin-top:10px">بيئة التدريب والمعدات المتاحة</label>
+    <select id="wz-ev">
+      <option value="all">جيم كامل (كل المعدات)</option>
+      <option value="home">معدات بسيطة بالبيت (دمبل / عقلة / أستيك)</option>
+      <option value="bw">تمرين منزلي بوزن الجسم فقط</option>
+    </select>
+    <button style="width:100%;margin-top:12px" onclick="applySplitWizard()">توليد البرنامج وتفعيله</button>
+  `);
+}
+
+function applySplitWizard() {
+  pg();
+  const res = buildAdaptiveSplit(document.getElementById('wz-sp').value, +document.getElementById('wz-dy').value, document.getElementById('wz-ev').value);
+  S.pgs.push({ n: res.title, days: res.daysPerWeek, env: res.envPref, t: res.templates, nx: 0 });
+  cl();
+  sw(S.pgs.length - 1);
+}
+
+function sw(j) {
+  pg();
+  if (j === S.ap || !S.pgs[j]) return;
+  const c = S.pgs[S.ap], n = S.pgs[j];
+  c.t = JSON.parse(JSON.stringify(T)); c.nx = S.nx;
+  T.splice(0, T.length, ...JSON.parse(JSON.stringify(n.t || [])));
+  S.nx = Math.min(n.nx || 0, Math.max(0, T.length - 1));
+  n.t = null; S.ap = j; savT(); R();
+}
+function rp() { pg(); dlg(`اسم البرنامج<input id="rpn" value="${esc(S.pgs[S.ap].n)}" style="margin-top:6px"><button style="margin-top:8px;width:100%" onclick="S.pgs[S.ap].n=document.getElementById('rpn').value.trim()||S.pgs[S.ap].n;sv();cl();R()">حفظ</button>`); }
+function dp() {
+  pg();
+  if (S.pgs.length < 2) return dlg('يجب الإبقاء على برنامج واحد على الأقل');
+  dlg(`حذف برنامج ${esc(S.pgs[S.ap].n)}؟ سجل تمارينك السابقة سيظل محفوظاً.<br><button class="r" style="margin-top:8px;width:100%" onclick="const i=S.ap,j=i===0?1:0;sw(j);S.pgs.splice(i,1);if(j>i)S.ap=j-1;sv();cl();R()">نعم، احذف</button>`);
+}
+
+function VL() {
+  const ms = ['الكل', ...new Set(LIB.map(l => l.m))];
+  const envs = [['all', 'الكل'], ['gym', 'جيم كامل'], ['home', 'معدات بسيطة'], ['bw', 'وزن الجسم بالبيت']];
+  return `
+    <div class="top"><h2 style="margin:0">مكتبة التمارين</h2><button class="s" onclick="libOn=0;R()">رجوع</button></div>
+    <div class="pill-row">${envs.map(([k, l]) => `<button class="pill ${lenv === k ? 'on' : ''}" onclick="lenv='${k}';R()">${l}</button>`).join('')}</div>
+    <div class="row">
+      <input placeholder="ابحث بالاسم العربي أو الإنجليزي..." value="${esc(lq)}" oninput="lq=this.value;ll.innerHTML=LL()">
+      <select onchange="lm=this.value;R()">${ms.map(m => `<option ${m === lm || (!lm && m === 'الكل') ? 'selected' : ''}>${m}</option>`).join('')}</select>
+    </div>
+    <div id="ll" style="margin-top:10px">${LL()}</div>`;
+}
+function LL() {
+  const envBadge = { gym: 'جيم', home: 'معدات بسيطة', bw: 'وزن الجسم' };
+  return LIB.map((l, i) => [l, i]).filter(([l]) =>
+    (lenv === 'all' || l.env === lenv) &&
+    (!lm || lm === 'الكل' || l.m === lm) &&
+    (l.n + l.ar + l.m).toLowerCase().includes(lq.toLowerCase())
+  ).map(([l, i]) => `
+    <div class="c row" style="align-items:center">
+      <div style="flex:1">
+        <b dir="ltr">${esc(l.n)}</b>
+        <div class="m">${esc(l.ar)} · ${l.m} · ${l.q}</div>
+        <span class="bd" style="margin-top:4px">${envBadge[l.env] || l.env} · ${l.a}${l.b > l.a ? '–' + l.b : ''}</span>
+      </div>
+      <button class="s" style="flex:0 0 auto" onclick="addx(${i})">+ إضافة</button>
+    </div>
+  `).join('') || '<div class="m">لا توجد تمارين مطابقة للبحث</div>';
+}
+function addx(i) { dlg(`إضافة <b dir="ltr">${esc(LIB[i].n)}</b> إلى:<br>${T.map((t, j) => `<button class="s" style="margin:4px;width:100%" onclick="addt(${i},${j})">${esc(t.n)}</button>`).join('')}`); }
+function addt(i, j) { const l = LIB[i]; T[j].x.push({ n: l.n, ar: l.ar, s: 3, a: l.a, b: l.b, w: 0, rs: l.rs, g: '', ty: l.ty }); savT(); dlg('تمت الإضافة إلى ' + esc(T[j].n) + ' ✓'); }
+function ed(i, k) {
+  const e = T[i].x[k];
+  dlg(`<b dir="ltr">${esc(e.n)}</b>
+    <div class="row" style="margin:6px 0"><label class="m">مجموعات<input id="es" type="number" value="${e.s}"></label><label class="m">الراحة (ث)<input id="er" type="number" value="${e.rs}"></label></div>
+    <div class="row"><label class="m">عدات من<input id="ea" type="number" value="${e.a}"></label><label class="m">إلى<input id="eb" type="number" value="${e.b}"></label></div>
+    <div class="row" style="margin:6px 0"><label class="m">وزن ابتدائي<input id="ew" type="number" value="${e.w}"></label><label class="m">سوبر سيت (B/C)<input id="eg" value="${e.g || ''}"></label></div>
+    <select id="et"><option value="r" ${e.ty === 'r' ? 'selected' : ''}>وزن × عدات</option><option value="t" ${e.ty === 't' ? 'selected' : ''}>وقت بالثواني</option><option value="bw" ${e.ty === 'bw' ? 'selected' : ''}>وزن الجسم + إضافي</option><option value="o" ${e.ty === 'o' ? 'selected' : ''}>عدات فقط</option></select>
+    <div class="row" style="margin-top:8px"><button onclick="es_(${i},${k})">حفظ</button><button class="r" onclick="dx(${i},${k})">حذف التمرين</button></div>`);
+}
+function es_(i, k) { const e = T[i].x[k]; e.s = Math.max(1, +es.value || 3); e.rs = +er.value || 0; e.a = +ea.value || 1; e.b = Math.max(e.a, +eb.value || e.a); e.w = +ew.value || 0; e.g = eg.value.trim().toUpperCase().slice(0, 1); e.ty = et.value; savT(); cl(); R(); }
+function dx(i, k) { dlg('حذف التمرين؟<br><button class="r" style="margin-top:8px;width:100%" onclick="T[' + i + '].x.splice(' + k + ',1);savT();cl();R()">نعم، احذف</button>'); }
+function mv(i, k, d) { const x = T[i].x, j = k + d; if (j < 0 || j >= x.length) return; [x[k], x[j]] = [x[j], x[k]]; savT(); R(); }
+function rn(i) { dlg(`اسم اليوم التدريبي<input id="rnn" value="${esc(T[i].n)}" style="margin-top:6px"><button style="margin-top:8px;width:100%" onclick="T[${i}].n=document.getElementById('rnn').value.trim()||T[${i}].n;savT();cl();R()">حفظ</button>`); }
+function nt() { T.push({ n: 'يوم ' + (T.length + 1), x: [] }); savT(); R(); }
+function dt(i) { if (T.length < 2) return dlg('يجب الإبقاء على يوم واحد على الأقل'); dlg(`حذف ${esc(T[i].n)}؟<br><button class="r" style="margin-top:8px;width:100%" onclick="T.splice(${i},1);if(S.nx>=T.length)S.nx=0;savT();cl();R()">نعم، احذف</button>`); }
+function cx(i) { dlg(`تمرين مخصص<input id="cn" placeholder="الاسم (إنجليزي)" dir="ltr" style="margin-top:6px"><input id="ca" placeholder="الشرح بالعربي" style="margin-top:6px"><select id="cm" style="margin-top:6px">${[...new Set(Object.values(MU))].map(m => `<option>${m}</option>`).join('')}</select><button style="margin-top:8px;width:100%" onclick="cx2(${i})">إضافة</button>`); }
+function cx2(i) { const n = cn.value.trim(); if (!n) return; T[i].x.push({ n, ar: ca.value.trim(), s: 3, a: 8, b: 10, w: 0, rs: 90, g: '', ty: 'r' }); MU[n] = cm.value; S.mu = S.mu || {}; S.mu[n] = cm.value; savT(); cl(); R(); }
+
+// ========== 12. ACTIVE WORKOUT, REST & STORY CARD STUDIO ==========
+const dw = w => S.dl && w > 0 ? Math.round(w * .85 / 2.5) * 2.5 : w;
+const vol = () => Math.round(act.ex.reduce((a, e) => e.ty === 't' ? a : a + e.sets.reduce((b, s) => b + (s.d && s.t !== 'W' ? (+s.w || 0) * (+s.r || 0) : 0), 0), 0));
+const HV = /\b(Row|Pull-ups|Chin-ups|Pulldown|Deadlift|RDL|Dumbbell|DB|Farmer's Walk|Dead Hang)\b/i;
+const wr = e => act && act.rd && act.rd.w && act.rd.w <= 2 && HV.test(e.n);
+
+function rt(k, v, i) { rdv[k] = rdv[k] === v ? 0 : v; rdr(i); }
+function rdr(i) {
+  dlg(`<b>فحص الجاهزية</b> <span class="m">(اختياري — 1 سيئ ← 5 ممتاز)</span>` +
+    [['s', 'جودة النوم'], ['e', 'مستوى الطاقة'], ['w', 'راحة المعصم/المفاصل']].map(([k, l]) =>
+      `<div style="margin-top:10px">${l}</div><div class="row">${[1, 2, 3, 4, 5].map(v => `<button class="${rdv[k] === v ? '' : 's'}" onclick="rt('${k}',${v},${i})">${v}</button>`).join('')}</div>`
+    ).join('') +
+    `<div class="row" style="margin-top:12px"><button onclick="cl();start2(${i},1)">ابدأ</button><button class="s" onclick="cl();start2(${i},0)">تخطّي</button></div>`);
+}
+function start(i) { rdv = { s: 0, e: 0, w: 0 }; rdr(i); }
+function start2(i, use) {
+  const t = i < 0 ? { n: 'تمرينة حرة', x: (T[S.nx] || T[0]).x } : T[i];
+  act = {
+    i, rd: use && (rdv.s || rdv.e || rdv.w) ? { ...rdv } : null, dh: {},
+    sts: Date.now(), start: Date.now(), t: t.n,
+    ex: t.x.map(e => {
+      const p = prev(e.n);
+      return { ...e, sets: [...Array(e.s)].map((_, j) => ({ w: dw(p && p[j] ? p[j].w : (S.w[e.n] ?? e.w)), r: '', d: 0, t: 'N' })) };
+    })
+  };
+  try { if (!(S.st && S.st.wl === 0)) navigator.wakeLock.request('screen').then(l => wl = l); } catch (_) {}
+  tk(); R();
+}
+function tk() {
+  clearInterval(tick);
+  tick = setInterval(() => {
+    if (!act || act.pa) return;
+    const a = document.getElementById('wt');
+    if (a) { const s = (Date.now() - act.start) / 1e3; a.textContent = fm(s); a.style.color = s > 3600 ? 'var(--a)' : ''; }
+    const v = document.getElementById('wv');
+    if (v) v.textContent = vol();
+  }, 1000);
+}
+function rz() {
+  act.start += Date.now() - act.pa; act.pa = 0; act.hb = Date.now(); tk();
+  try { if (!(S.st && S.st.wl === 0)) navigator.wakeLock.request('screen').then(l => wl = l); } catch (_) {}
+  R();
+}
+function lab(i) { const E = act.ex, e = E[i]; if (!e.g) return ''; let k = 0; while (i - k - 1 >= 0 && E[i - k - 1].g === e.g) k++; return e.g + (k + 1); }
+function nxt(i, j) {
+  const E = act.ex, e = E[i]; let a = i, b = i;
+  if (e.g) { while (a > 0 && E[a - 1].g === e.g) a--; while (b < E.length - 1 && E[b + 1].g === e.g) b++; }
+  if (e.g && i < b) { const t = E[i + 1]; if (t.sets[j] && !t.sets[j].d) return { i: i + 1, j }; }
+  if (e.g && i === b && a < b && E[a].sets[j + 1] && !E[a].sets[j + 1].d) return { i: a, j: j + 1 };
+  if (e.sets[j + 1] && !e.sets[j + 1].d) return { i, j: j + 1 };
+  for (let x = i + 1; x < E.length; x++) { const k = E[x].sets.findIndex(s => !s.d); if (k >= 0) return { i: x, j: k }; }
+  return null;
+}
+
+const STL = {
+  N: ['عادية', 'مجموعة عمل أساسية'],
+  W: ['تسخين', 'خفيفة للإحماء، ولا تُحسب في الحجم'],
+  D: ['دروب سيت', 'بعد الفشل خفّف الوزن واكمل من غير راحة'],
+  F: ['فشل عضلي', 'لحد ما تقدرش تكمل عدة إضافية']
+};
+function ty(i, j) {
+  dlg('<b>نوع المجموعة</b>' + Object.entries(STL).map(([k, [l, d]]) =>
+    `<button class="${act.ex[i].sets[j].t === k ? '' : 's'}" style="width:100%;margin-top:8px;text-align:right" onclick="act.ex[${i}].sets[${j}].t='${k}';cl();R()">${l}<div style="font-weight:400;font-size:12px;opacity:.8">${d}</div></button>`
+  ).join(''));
+}
+function wu(i) {
+  const e = act.ex[i];
+  if (e.sets.some(s => s.t === 'W')) return dlg('التسخين مضاف بالفعل');
+  const w = +(e.sets.find(s => s.t !== 'W') || e.sets[0]).w;
+  if (!w) return dlg('اكتب وزن العمل أولاً ثم اضغط تسخين');
+  e.sets.unshift(...[[.5, 8], [.7, 5], [.85, 2]].map(([p, r]) => ({ w: Math.round(w * p / 2.5) * 2.5, r, d: 0, t: 'W' })));
+  act.nx = null; R();
+}
+function ck(i, j) {
+  if (act.pa) rz();
+  const s = act.ex[i].sets[j];
+  s.d = s.d ? 0 : 1;
+  if (s.d) {
+    if (!s.r) { const p = prev(act.ex[i].n); s.r = p && p[j] ? p[j].r : act.ex[i].a; }
+    vib(60);
+    rest = { end: Date.now() + act.ex[i].rs * (s.t === 'W' ? .25 : 1) * 1e3 };
+    rb.style.display = 'flex';
+    renderRestDhikr();
+    rl();
+    act.nx = nxt(i, j);
+    const t = act.nx;
+    rn.textContent = t ? 'التالي: ' + (lab(t.i) ? lab(t.i) + ' — ' : '') + act.ex[t.i].n + ' (مجموعة ' + (t.j + 1) + ')' : 'آخر مجموعة في التمرينة';
+  } else act.nx = null;
+  R();
+  if (act.nx) { const el = document.getElementById('s' + act.nx.i + '_' + act.nx.j); el && el.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+}
+function rl() {
+  clearInterval(rI);
+  const u = () => {
+    const l = (rest.end - Date.now()) / 1e3;
+    rt.textContent = fm(l);
+    if (l <= 0) { beep(1000, .5); vib([200, 100, 200]); rS(); }
+  };
+  u(); rI = setInterval(u, 250);
+}
+function rA(n) { if (rest) rest.end += n * 1e3; }
+function rS() { clearInterval(rI); rest = null; rb.style.display = 'none'; }
+
+function VA() {
+  return `
+    <div class="top">
+      <b id="wt" style="color:var(--em)">${fm(((act.pa || Date.now()) - act.start) / 1e3)}</b>
+      <span>حجم: <b id="wv">${vol()}</b> كجم</span>
+      <button onclick="fin()">إنهاء</button>
+    </div>
+    ${act.pa ? '<div class="c" style="border-color:var(--a)"><b>التمرينة متوقفة مؤقتاً</b><div class="m">العدّاد متوقف عند آخر مجموعة سجلتها.</div><button style="width:100%;margin-top:8px" onclick="rz()">استكمال التمرينة</button></div>' : ''}
+    ${act.ex.map((e, i) => {
+      const p = prev(e.n);
+      return `
+        <div class="c" style="${e.g ? 'border-inline-start:4px solid ' + ({ B: '#10B981', C: '#F59E0B', D: '#38BDF8' }[e.g] || '#10B981') + ';' : ''}">
+          <h3 dir="ltr">${xi(e.n)}${esc(e.n)}</h3>
+          <div class="m">${esc(e.ar)} — ${e.a}${e.b > e.a ? '–' + e.b : ''} ${e.ty === 't' ? 'ثانية' : 'عدة'}${e.ty === 'bw' ? ' · وزن الجسم + إضافي' : ''} ${e.g ? `<span class="bd">${lab(i)}</span>` : ''}</div>
+          ${ready(e) ? '<span class="bd" style="margin-top:4px">جاهز لكسر الوزن! +2.5 إلى 5 كجم</span>' : ''}
+          ${pl(e.n) ? '<span class="bd" style="background:rgba(245,158,11,.15);color:var(--a);border-color:var(--a);margin-top:4px">ثبات 3 جلسات: غيّر نطاق العدات أو فعّل Deload</span>' : ''}
+          ${wr(e) ? '<div class="bd" style="background:rgba(245,158,11,.15);color:var(--a);border-color:var(--a);display:block;margin:6px 0">تنبيه المعصم: استخدم أربطة السحب اليوم وحافظ على استقامة الرسغ</div>' : ''}
+          <div class="sh"><span>النوع</span><span>كجم</span><span>عدات</span><span>✓</span></div>
+          ${act.ex[i].sets.map((s, j) => `
+            <div id="s${i}_${j}" class="row${act.nx && act.nx.i === i && act.nx.j === j ? ' nx' : ''}${s.d ? ' sd' : ''}" style="margin-top:6px">
+              <button class="s n" style="${s.t === 'W' ? 'background:#78350F;color:#FCD34D' : s.t === 'D' ? 'background:#064E3B;color:#6EE7B7' : s.t === 'F' ? 'background:#7F1D1D;color:#FECACA' : ''}" onclick="ty(${i},${j})">${s.t === 'N' ? j + 1 : ico({ W: 'flame', D: 'down', F: 'zap' }[s.t], 18)}</button>
+              <input type="number" inputmode="decimal" ${e.ty === 'o' ? 'disabled style="opacity:.25"' : ''} value="${s.w}" oninput="act.ex[${i}].sets[${j}].w=this.value" placeholder="${e.ty === 'bw' ? '+كجم' : 'كجم'}">
+              <input type="number" inputmode="numeric" value="${s.r}" oninput="act.ex[${i}].sets[${j}].r=this.value" placeholder="${p && p[j] ? p[j].r : e.a}">
+              <button class="s n" style="${e.ty === 't' ? '' : 'display:none;'}flex:0 0 54px;font-size:12px" id="tm${i}_${j}" onclick="tmS(${i},${j})">${tm && tm.i === i && tm.j === j ? '■' : '▶'}</button>
+              <button class="n ${s.d ? 'g' : 's'}" onclick="ck(${i},${j})">✓</button>
+            </div>
+          `).join('')}
+          <div class="row" style="margin-top:8px">
+            <button class="s" onclick="act.ex[${i}].sets.push({w:act.ex[${i}].sets.at(-1).w,r:'',d:0,t:'N'});R()">+ مجموعة</button>
+            ${e.ty === 'r' ? `<button class="s" onclick="wu(${i})">تسخين</button><button class="s" onclick="pl2(${i})">طارات</button>` : ''}
+            <button class="s" onclick="sq(${i})">تبديل</button>
+          </div>
+        </div>
+      `;
+    }).join('')}
+    <button class="r" style="width:100%" onclick="dlg('إلغاء التمرينة الحالية؟<br><button class=r style=margin-top:8px;width:100% onclick=end();cl()>نعم، إلغاء</button>')">إلغاء التمرينة</button>`;
+}
+
+async function fin() {
+  const ex = act.ex.map(e => ({
+    n: e.n, ty: e.ty,
+    sets: e.sets.filter(s => s.d).map(s => ({ w: +s.w || 0, r: +s.r || 0, t: s.t, d: 1 }))
+  })).filter(e => e.sets.length);
+  const old = Object.fromEntries(pr().map(p => [p.n, p.v]));
+  const durSec = Math.round((Date.now() - act.start) / 1e3);
+  const v = vol();
+  const dhikrData = { ...(act.dh || {}) };
+  const tplName = act.t;
+
+  S.h.push({ date: td(), tpl: tplName, dur: durSec, ex, dl: S.dl ? 1 : 0, rd: act.rd || null, dh: dhikrData, st: act.sts, ts: Date.now() });
+  const np = pr().filter(p => old[p.n] && p.v > old[p.n] + .01).map(p => p.n);
+  if (act.i >= 0) S.nx = (act.i + 1) % T.length;
+  await sv();
+  end();
+  openStoryStudio({ tpl: tplName, dur: fm(durSec), vol: v, prs: np, dh: dhikrData, date: td() });
+}
+
+function end() {
+  tmX(0, 1); clearInterval(tick); rS();
+  try { wl && wl.release(); } catch (_) {}
+  act = null; R();
+}
+
+// ========== STORY CARD STUDIO ==========
+let ST_DATA = null, ST_CFG = { ratio: '9:16', showVol: 1, showDur: 1, showDh: 1, showAvatar: 1, note: '' };
+
+function wrapCanvasText(ctx, text, x, y, maxWidth, lineHeight, maxLines = 2) {
+  const words = text.split(' ');
+  let line = '', lines = [];
+  for (let n = 0; n < words.length; n++) {
+    const test = line + words[n] + ' ';
+    if (ctx.measureText(test).width > maxWidth && n > 0) {
+      lines.push(line.trim());
+      line = words[n] + ' ';
+      if (lines.length === maxLines - 1) break;
+    } else line = test;
+  }
+  lines.push(line.trim());
+  lines.slice(0, maxLines).forEach((l, i) => ctx.fillText(l, x, y + i * lineHeight));
+}
+
+function openStoryStudio(data) {
+  ST_DATA = data;
+  const dhText = formatDhikrSummary(data.dh);
+  dlg(`
+    <div style="text-align:center">
+      <div style="color:var(--em)">${ico('sparkles', 28)}</div>
+      <h3 style="margin:4px 0">أحسنت! تمت التمرينة بنجاح</h3>
+      <div class="m">${esc(data.tpl)} · المدة ${data.dur} · الحجم ${data.vol} كجم</div>
+      ${data.prs.length ? `<div class="bd" style="margin-top:6px">رقم قياسي جديد: ${esc(data.prs.join('، '))}</div>` : ''}
+      ${dhText ? `<div class="dhikr-box" style="margin-top:10px;text-align:right"><b style="color:var(--em);font-size:13px">مبروك، تم استغلال وقت الراحة في ذكر الله:</b><div class="m" style="color:var(--t);margin-top:2px">${esc(dhText)}</div></div>` : ''}
+    </div>
+    <hr style="border:0;border-top:1px solid var(--bd);margin:12px 0">
+    <h3 style="font-size:14px">بطاقة الإنجاز القابلة للمشاركة</h3>
+    <div class="row" style="margin:6px 0">
+      <button class="s" onclick="uav.click()">${USER_AVATAR ? 'تغيير صورتي' : '+ إضافة صورتي'}</button>
+      <select onchange="ST_CFG.ratio=this.value;drawStoryCard()">
+        <option value="9:16">مقاس ستوري (9:16)</option>
+        <option value="1:1">مقاس مربع (1:1)</option>
+      </select>
+    </div>
+    <input id="uav" type="file" accept="image/*" hidden onchange="setUserAvatar(this.files[0])">
+    <input placeholder="أضف عبارة تحفيزية قصيرة (اختياري)..." oninput="ST_CFG.note=this.value;drawStoryCard()" style="margin-bottom:8px">
+    <div class="pill-row">
+      <button class="pill ${ST_CFG.showAvatar ? 'on' : ''}" onclick="ST_CFG.showAvatar^=1;this.classList.toggle('on');drawStoryCard()">صورتي</button>
+      <button class="pill ${ST_CFG.showVol ? 'on' : ''}" onclick="ST_CFG.showVol^=1;this.classList.toggle('on');drawStoryCard()">الحجم (كجم)</button>
+      <button class="pill ${ST_CFG.showDur ? 'on' : ''}" onclick="ST_CFG.showDur^=1;this.classList.toggle('on');drawStoryCard()">المدة</button>
+      <button class="pill ${ST_CFG.showDh ? 'on' : ''}" onclick="ST_CFG.showDh^=1;this.classList.toggle('on');drawStoryCard()">حصاد الذكر</button>
+    </div>
+    <canvas id="st-cv" style="width:100%;max-height:340px;object-fit:contain;border-radius:14px;border:1px solid var(--bd);margin-top:6px;background:#0A0F1A"></canvas>
+    <button style="width:100%;margin-top:8px" onclick="shareStoryCard()">${ico('share')} مشاركة بطاقة الإنجاز</button>
+  `);
+  setTimeout(drawStoryCard, 40);
+}
+
+async function setUserAvatar(f) {
+  if (!f) return;
+  USER_AVATAR = await cmp(f);
+  await pput('u:avatar', USER_AVATAR);
+  drawStoryCard();
+}
+
+function drawStoryCard() {
+  const cv = document.getElementById('st-cv');
+  if (!cv || !ST_DATA) return;
+  const isStory = ST_CFG.ratio === '9:16';
+  const W = 1080, H = isStory ? 1920 : 1080;
+  cv.width = W; cv.height = H;
+  const ctx = cv.getContext('2d');
+
+  const bg = ctx.createLinearGradient(0, 0, W, H);
+  bg.addColorStop(0, '#0A0F1A'); bg.addColorStop(0.55, '#0F172A'); bg.addColorStop(1, '#062822');
+  ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+
+  const rad = ctx.createRadialGradient(W * 0.5, H * 0.25, 40, W * 0.5, H * 0.25, 520);
+  rad.addColorStop(0, 'rgba(16,185,129,0.18)'); rad.addColorStop(1, 'rgba(16,185,129,0)');
+  ctx.fillStyle = rad; ctx.fillRect(0, 0, W, H);
+
+  ctx.strokeStyle = 'rgba(16,185,129,0.35)'; ctx.lineWidth = 4;
+  ctx.beginPath(); ctx.roundRect(48, 48, W - 96, H - 96, 44); ctx.stroke();
+
+  const renderContent = (imgObj) => {
+    let y = isStory ? 220 : 120;
+    ctx.textAlign = 'center';
+
+    if (ST_CFG.showAvatar && imgObj) {
+      const r = isStory ? 110 : 78;
+      ctx.save();
+      ctx.beginPath(); ctx.arc(W / 2, y + r, r, 0, Math.PI * 2); ctx.closePath(); ctx.clip();
+      const s = Math.min(imgObj.width, imgObj.height);
+      const sx = (imgObj.width - s) / 2, sy = (imgObj.height - s) / 2;
+      ctx.drawImage(imgObj, sx, sy, s, s, W / 2 - r, y, r * 2, r * 2);
+      ctx.restore();
+      ctx.strokeStyle = '#10B981'; ctx.lineWidth = 8;
+      ctx.beginPath(); ctx.arc(W / 2, y + r, r + 4, 0, Math.PI * 2); ctx.stroke();
+      y += r * 2 + 52;
+    } else {
+      y += 40;
+    }
+
+    ctx.fillStyle = '#10B981'; ctx.font = 'bold 34px system-ui, sans-serif';
+    ctx.fillText('إنجاز اليوم • ' + ST_DATA.date, W / 2, y); y += 68;
+
+    ctx.fillStyle = '#F1F5F9'; ctx.font = 'bold 60px system-ui, sans-serif';
+    ctx.fillText(ST_DATA.tpl, W / 2, y); y += 68;
+
+    if (ST_CFG.note.trim()) {
+      ctx.fillStyle = '#94A3B8'; ctx.font = '32px system-ui, sans-serif';
+      ctx.fillText('« ' + ST_CFG.note.trim().slice(0, 48) + ' »', W / 2, y); y += 60;
+    }
+
+    const stats = [];
+    if (ST_CFG.showVol) stats.push({ l: 'إجمالي الأوزان', v: ST_DATA.vol + ' كجم' });
+    if (ST_CFG.showDur) stats.push({ l: 'مدة التمرين', v: ST_DATA.dur });
+    if (stats.length) {
+      y += 16;
+      const bw = stats.length === 2 ? 430 : 640;
+      const startX = stats.length === 2 ? (W - (bw * 2 + 36)) / 2 : (W - bw) / 2;
+      stats.forEach((st, idx) => {
+        const bx = startX + idx * (bw + 36);
+        ctx.fillStyle = 'rgba(17,24,39,0.88)'; ctx.strokeStyle = '#1E293B'; ctx.lineWidth = 3;
+        ctx.beginPath(); ctx.roundRect(bx, y, bw, 170, 28); ctx.fill(); ctx.stroke();
+        ctx.fillStyle = '#94A3B8'; ctx.font = '30px system-ui, sans-serif';
+        ctx.fillText(st.l, bx + bw / 2, y + 58);
+        ctx.fillStyle = '#10B981'; ctx.font = 'bold 52px system-ui, sans-serif';
+        ctx.fillText(st.v, bx + bw / 2, y + 128);
+      });
+      y += 215;
+    }
+
+    const dhSummary = formatDhikrSummary(ST_DATA.dh);
+    if (ST_CFG.showDh && dhSummary) {
+      ctx.fillStyle = 'rgba(16,185,129,0.12)'; ctx.strokeStyle = 'rgba(16,185,129,0.45)'; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.roundRect(96, y, W - 192, 185, 28); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = '#10B981'; ctx.font = 'bold 32px system-ui, sans-serif';
+      ctx.fillText('حصاد الذكر في وقت الراحة', W / 2, y + 56);
+      ctx.fillStyle = '#F1F5F9'; ctx.font = 'bold 28px system-ui, sans-serif';
+      wrapCanvasText(ctx, dhSummary, W / 2, y + 108, W - 240, 42, 2);
+    }
+
+    ctx.fillStyle = '#64748B'; ctx.font = 'bold 28px system-ui, sans-serif';
+    ctx.fillText('Malik GYM • مطوّر بواسطة مالك يوسف', W / 2, H - 92);
+  };
+
+  if (ST_CFG.showAvatar && USER_AVATAR) {
+    const img = new Image(); img.onload = () => renderContent(img); img.src = USER_AVATAR;
+  } else renderContent(null);
+}
+
+async function shareStoryCard() {
+  const cv = document.getElementById('st-cv');
+  if (!cv) return;
+  const dataUrl = cv.toDataURL('image/png');
+  const C = window.Capacitor;
+  if (C && C.isNativePlatform && C.isNativePlatform()) {
+    try {
+      const P = C.Plugins;
+      const base64 = dataUrl.split(',')[1];
+      const r = await P.Filesystem.writeFile({ path: 'malik-gym-story-' + td() + '.png', data: base64, directory: 'CACHE' });
+      await P.Share.share({ title: 'إنجاز التمرينة — Malik GYM', url: r.uri, dialogTitle: 'مشاركة بطاقة الإنجاز' });
+      return;
+    } catch (_) {}
+  }
+  const a = document.createElement('a'); a.href = dataUrl; a.download = 'malik-gym-story-' + td() + '.png'; a.click();
+}
+
+// ========== 13. TIMED SETS, PLATES & SWAP ==========
+function tmX(sv_, fin) {
+  if (!tm) return;
+  clearInterval(tm.iv);
+  if (sv_ && !fin) act.ex[tm.i].sets[tm.j].r = Math.round((Date.now() - tm.t0) / 1e3);
+  tm = null;
+  if (!fin) R();
+}
+function tmS(i, j) {
+  if (tm && tm.i === i && tm.j === j) return tmX(1);
+  tmX(0, 1);
+  const e = act.ex[i];
+  tm = { i, j, t0: Date.now(), dur: +(e.b || e.a) || 30, ls: 0 };
+  tm.iv = setInterval(() => {
+    const l = tm.dur - (Date.now() - tm.t0) / 1e3, sec = Math.ceil(l), b = document.getElementById('tm' + i + '_' + j);
+    if (b) b.textContent = fm(l);
+    if (sec <= 3 && sec > 0 && sec !== tm.ls) { tm.ls = sec; beep(660, .1); }
+    if (l <= 0) { const s = act.ex[i].sets[j]; s.r = tm.dur; tmX(0, 1); beep(1200, .5); vib([200, 100, 200]); if (!s.d) ck(i, j); else R(); }
+  }, 250);
+  R();
+}
+
+function plV(w, bar) {
+  let s = Math.round((w - bar) / 2 * 100) / 100;
+  if (!(s > 0)) return '<div class="m">الوزن أقل من وزن البار أو غير محدد</div>';
+  const H = { 20: 84, 15: 76, 10: 64, 5: 50, 2.5: 40, 1.25: 32 }, C = { 20: '#10B981', 15: '#F59E0B', 10: '#38BDF8', 5: '#E5E7EB', 2.5: '#EF4444', 1.25: '#9CA3AF' }, o = [];
+  [20, 15, 10, 5, 2.5, 1.25].forEach(p => { while (s >= p - 1e-9) { o.push(p); s = Math.round((s - p) * 100) / 100; } });
+  return `<div dir="ltr" style="display:flex;align-items:center;margin:10px 0;overflow:auto"><div style="width:26px;height:10px;background:#6b7280;border-radius:3px"></div>${o.map(p => `<div style="width:${p >= 5 ? 15 : 10}px;height:${H[p]}px;background:${C[p]};border-radius:3px;margin-left:2px;display:flex;align-items:center;justify-content:center;font-size:9px;color:#000;font-weight:700">${p}</div>`).join('')}<div style="flex:1;min-width:20px;height:10px;background:#6b7280"></div></div><div>كل جانب: <b>${o.join(' + ') || '—'}</b>${s > 0 ? ` <span class="m">(متبقي ${s} كجم لكل جانب)</span>` : ''}</div>`;
+}
+function pc() { prr.innerHTML = plV(+pw.value, +pb.value); }
+function plU() { plo.innerHTML = plV(+plw.value, +plb.value); }
+function pl2(i) { const e = act.ex[i], w = +((e.sets.find(s => s.t !== 'W') || e.sets[0]).w) || ''; dlg(`<b>حاسبة الطارات</b><div class="row" style="margin-top:8px"><input id="plw" type="number" inputmode="decimal" value="${w}" placeholder="الوزن الكلي" oninput="plU()"><select id="plb" onchange="plU()"><option>20</option><option>15</option><option>10</option></select></div><div id="plo">${plV(w, 20)}</div>`); }
+
+function sq(i) {
+  const e = act.ex[i];
+  if (e.sets.some(s => s.d)) return dlg('لا يمكن التبديل بعد تسجيل مجموعات للتمرين');
+  const m = MU[e.n];
+  ALT = m ? [...new Set([...LIB.map(l => l.n), ...BASE.flatMap(t => t.x).map(x => x.n)])].filter(n => MU[n] === m && n !== e.n && !act.ex.some(x => x.n === n)).map(n => exFromLib(n)) : [];
+  if (!ALT.length) return dlg('لا توجد بدائل مسجلة لنفس العضلة');
+  dlg(`تبديل <b dir="ltr">${esc(e.n)}</b> <span class="m">(${m})</span><label style="display:block;margin:8px 0"><input type="checkbox" id="sqs" style="width:auto;min-height:auto"> احفظ التغيير في البرنامج الأساسي</label>${ALT.map((l, k) => `<button class="s" style="margin:3px;width:100%" dir="ltr" onclick="sq2(${i},${k})">${esc(l.n)} — ${esc(l.ar)}</button>`).join('')}`);
+}
+function sq2(i, k) {
+  const n = ALT[k], o = act.ex[i], p = prev(n.n), c = o.sets.length;
+  if (sqs.checked) { const t = act.i < 0 ? S.nx : act.i; if (T[t] && T[t].x[i]) { T[t].x[i] = { ...n, g: o.g, s: o.s, rs: o.g ? o.rs : n.rs }; savT(); } }
+  act.ex[i] = { ...n, g: o.g, rs: o.g ? o.rs : n.rs, sets: [...Array(c)].map((_, j) => ({ w: dw(p && p[j] ? p[j].w : (S.w[n.n] ?? n.w)), r: '', d: 0, t: 'N' })) };
+  act.nx = null; cl(); R();
+}
+
+// ========== 14. HISTORY VIEW ==========
+const fT = t => new Date(t).toLocaleTimeString('ar-EG-u-nu-latn', { hour: '2-digit', minute: '2-digit' });
+const fD = d => new Date(d + 'T12:00:00').toLocaleDateString('ar-EG-u-nu-latn', { weekday: 'long', day: 'numeric', month: 'long' });
+const hvol = h => Math.round(h.ex.reduce((a, x) => x.ty === 't' ? a : a + x.sets.reduce((b, s) => b + (s.t !== 'W' ? s.w * s.r : 0), 0), 0));
+const hts = h => h.st ? fT(h.st) + ' – ' + fT(h.ts) : '';
+
+function VHs() {
+  return `<div class="top"><h2 style="margin:0">سجل التمارين</h2><button class="s" onclick="hv=0;R()">رجوع</button></div>` +
+    (S.h.map((h, i) => [h, i]).reverse().map(([h, i]) => {
+      const dh = formatDhikrSummary(h.dh);
+      return `<div class="c" onclick="hd(${i})"><div class="row"><b>${esc(h.tpl)}</b><span class="m" style="text-align:left">${fD(h.date)}</span></div><div class="m">${hts(h)} · ${fm(h.dur)} · ${h.ex.length} تمارين · حجم ${hvol(h)} كجم</div>${dh ? `<div class="m" style="color:var(--em);margin-top:4px">الذكر: ${esc(dh)}</div>` : ''}</div>`;
+    }).join('') || '<div class="m">لا توجد تمارين مسجلة بعد</div>');
+}
+function hd(i) {
+  const h = S.h[i];
+  const dh = formatDhikrSummary(h.dh);
+  dlg(`<b>${esc(h.tpl)}</b><div class="m">${fD(h.date)} ${hts(h)}</div>
+    ${dh ? `<div class="dhikr-box" style="margin:8px 0;text-align:right"><b style="color:var(--em);font-size:12px">حصاد الذكر:</b><div class="m" style="color:var(--t)">${esc(dh)}</div></div>` : ''}
+    ${h.ex.map(x => `<div style="margin:6px 0"><b dir="ltr">${esc(x.n)}</b><div class="m">${x.sets.map(s => (s.t && s.t !== 'N' ? ({ W: 'تسخين', D: 'دروب', F: 'فشل' }[s.t] || '') + ' ' : '') + s.w + '×' + s.r).join(' · ')}</div></div>`).join('')}
+    <div class="row" style="margin-top:10px">
+      <button onclick="cl();openStoryStudio({tpl:S.h[${i}].tpl,dur:fm(S.h[${i}].dur),vol:hvol(S.h[${i}]),prs:[],dh:S.h[${i}].dh||{},date:S.h[${i}].date})">بطاقة ستوري</button>
+      <button class="r" onclick="S.h.splice(${i},1);sv();cl();R()">حذف</button>
+    </div>`);
+}
+
+// ========== 15. BODY, NUTRITION & PHOTO VAULT ==========
+function VB() {
+  const b = [...S.bd].sort((a, c) => a.d < c.d ? -1 : 1);
+  const ma = b.map((x, i) => { const s = b.slice(Math.max(0, i - 6), i + 1); return s.reduce((a, y) => a + y.w, 0) / s.length; });
+  let svg = '';
+  if (b.length > 1) {
+    const all = [...b.map(x => x.w), ...ma], lo = Math.min(...all) - 1, hi = Math.max(...all) + 1;
+    const X = i => 10 + i * 280 / (b.length - 1), Y = v => 90 - (v - lo) / (hi - lo) * 80;
+    const L = a => a.map((v, i) => X(i) + ',' + Y(v)).join(' ');
+    svg = `<svg viewBox="0 0 300 100" style="width:100%"><polyline fill="none" stroke="#475569" points="${L(b.map(x => x.w))}"/><polyline fill="none" stroke="#10B981" stroke-width="2.5" points="${L(ma)}"/></svg>`;
+  }
+  return `<h2>الجسم والتغذية</h2>
+    <div class="c"><h3>الوزن</h3><div class="row"><input id="bw" type="number" inputmode="decimal" placeholder="كجم"><button onclick="abw()">حفظ</button></div>${svg}<div class="m">الخط الزمردي: المتوسط المتحرك 7 أيام ${b.length ? '— آخر وزن ' + b.at(-1).w + ' / متوسط ' + ma.at(-1).toFixed(1) : ''}</div></div>
+    <div class="c"><h3>حاسبة الماكروز <button class="s" style="min-height:28px;padding:2px 8px" onclick="inf('t')">i</button></h3><div class="row"><input id="mw" placeholder="وزن" type="number"><input id="mh" placeholder="طول سم" type="number"><input id="ma" placeholder="عمر" type="number"></div><div class="row" style="margin-top:6px"><select id="mg"><option value="1.1">ذكر - نشاط عالي</option><option value="1">ذكر - نشاط متوسط</option></select><select id="mo"><option value="-400">تنشيف (Cut)</option><option value="0">ثبات (Recomp)</option><option value="250">تضخيم صافي</option></select></div><button style="margin-top:6px;width:100%" onclick="mc()">احسب</button><div id="mr" class="m" style="margin-top:6px"></div></div>
+    ${VF()}${VC()}${VV()}`;
+}
+function abw() { const v = +bw.value; if (!v) return; S.bd = S.bd.filter(x => x.d !== td()); S.bd.push({ d: td(), w: v }); sv(); R(); }
+function mc() { const w = +mw.value, h = +mh.value, a = +ma.value; if (!w || !h || !a) return; const bmr = 10 * w + 6.25 * h - 5 * a + 5, t = Math.round(bmr * 1.55 * (+mg.value > 1 ? 1.1 : 1) + +mo.value), p = Math.round(w * 2), f = Math.round(w * .9); mr.innerHTML = `سعرات: <b>${t}</b> — بروتين ${p}جم — دهون ${f}جم — كارب ${Math.round((t - p * 4 - f * 9) / 4)}جم — ماء ${(w * .035).toFixed(1)} لتر`; }
+
+function VF() {
+  const g = S.gl || {}, G = { p: g.p || 160, k: g.k || 2600, wt: g.wt || 10, st: g.st || 9000 }, d = S.dy[td()] || {};
+  const rg = (l, v, t, c) => { const f = Math.min(1, (v || 0) / t), r = 26, C = 2 * Math.PI * r; return `<div style="text-align:center"><svg viewBox="0 0 64 64" width="64"><circle cx="32" cy="32" r="${r}" fill="none" stroke="#1E293B" stroke-width="7"/><circle cx="32" cy="32" r="${r}" fill="none" stroke="${c}" stroke-width="7" stroke-linecap="round" stroke-dasharray="${f * C} ${C}" transform="rotate(-90 32 32)"/></svg><div class="m">${l}<br>${v || 0}/${t}</div></div>`; };
+  return `<div class="c"><h3>التغذية والعادات</h3><div class="row">${rg('بروتين', d.p, G.p, '#10B981')}${rg('سعرات', d.k, G.k, '#F59E0B')}${rg('ماء', d.wt, G.wt, '#38BDF8')}${rg('خطوات', d.st, G.st, '#34D399')}</div><div class="row" style="margin-top:8px"><button class="s" onclick="ask('سعرات؟',300,v=>ad('k',v))">+ سعرات</button><button class="s" onclick="gl0()">الأهداف</button></div><h3 style="margin-top:12px">وجباتي السريعة</h3>${(S.ml || []).map((m, i) => `<div class="row" style="margin:4px 0"><button style="flex:3" onclick="ml1(${i})">${esc(m.n)} — ${m.p}ج / ${m.k}</button><button class="s" style="flex:0 0 40px" onclick="ml2(${i})">×</button></div>`).join('')}<button class="s" style="margin-top:6px;width:100%" onclick="ml0()">+ وجبة جديدة</button></div>`;
+}
+function gl0() { const g = S.gl || {}; dlg(`الأهداف اليومية<input id="gp" type="number" placeholder="بروتين جم" value="${g.p || 160}" style="margin-top:6px"><input id="gk" type="number" placeholder="سعرات" value="${g.k || 2600}" style="margin-top:6px"><input id="gw" type="number" placeholder="أكواب ماء" value="${g.wt || 10}" style="margin-top:6px"><input id="gs" type="number" placeholder="خطوات" value="${g.st || 9000}" style="margin-top:6px"><button style="margin-top:8px;width:100%" onclick="S.gl={p:+gp.value||160,k:+gk.value||2600,wt:+gw.value||10,st:+gs.value||9000};sv();cl();R()">حفظ</button>`); }
+function ml0() { dlg('<input id="mn" placeholder="اسم الوجبة"><input id="mp" type="number" placeholder="بروتين جم" style="margin-top:6px"><input id="mk" type="number" placeholder="سعرات" style="margin-top:6px"><button style="margin-top:8px;width:100%" onclick="if(mn.value.trim()){S.ml=S.ml||[];S.ml.push({n:mn.value.trim(),p:+mp.value||0,k:+mk.value||0});sv();cl();R()}">حفظ</button>'); }
+function ml1(i) { const m = S.ml[i], d = S.dy[td()] = S.dy[td()] || {}; d.p = (d.p || 0) + m.p; d.k = (d.k || 0) + m.k; sv(); R(); }
+function ml2(i) { S.ml.splice(i, 1); sv(); R(); }
+
+const MF = [['w', 'الخصر'], ['c', 'الصدر'], ['a', 'الذراع'], ['s', 'الكتف'], ['t', 'الفخذ'], ['n', 'الرقبة']];
+function VC() {
+  const L = S.ms || [], a = L.at(-1), b = L.at(-2);
+  let fat = '';
+  if (a && S.ht && a.w > a.n) fat = (495 / (1.0324 - .19077 * Math.log10(a.w - a.n) + .15456 * Math.log10(S.ht)) - 450).toFixed(1) + '%';
+  return `<div class="c"><h3>قياسات الجسم (سم) <button class="s" style="min-height:28px;padding:2px 8px" onclick="inf('f')">i</button></h3>${a ? MF.map(([k, l]) => `<div class="row" style="margin:3px 0"><span>${l}</span><span>${a[k] || '—'}</span><span class="m">${b && a[k] && b[k] ? (a[k] - b[k] > 0 ? '+' : '') + (a[k] - b[k]).toFixed(1) : ''}</span></div>`).join('') + (fat ? `<div>نسبة الدهون التقديرية: <b style="color:var(--em)">${fat}</b></div>` : '') : '<div class="m">لا توجد قياسات مسجلة</div>'}<button style="margin-top:8px;width:100%" onclick="cm0()">+ قياس جديد</button></div>`;
+}
+function cm0() { dlg(MF.map(([k, l]) => `<input id="q_${k}" type="number" placeholder="${l}" style="margin-top:6px">`).join('') + `<input id="q_h" type="number" placeholder="الطول (سم)" value="${S.ht || ''}" style="margin-top:6px"><button style="margin-top:8px;width:100%" onclick="cm1()">حفظ</button>`); }
+function cm1() { const o = { d: td() }; MF.forEach(([k]) => { const v = +document.getElementById('q_' + k).value; if (v) o[k] = v; }); const h = +q_h.value; if (h) S.ht = h; S.ms = (S.ms || []).filter(x => x.d !== o.d); S.ms.push(o); sv(); cl(); R(); }
+
+function cmp(f) {
+  return new Promise((ok, no) => {
+    const i = new Image(), r = new FileReader();
+    if (f.type === 'image/gif' && f.size < 3e6) { r.onload = () => ok(r.result); r.readAsDataURL(f); return; }
+    i.onload = () => {
+      const k = Math.min(1, 800 / Math.max(i.width, i.height)), c = document.createElement('canvas');
+      c.width = Math.round(i.width * k); c.height = Math.round(i.height * k);
+      c.getContext('2d').drawImage(i, 0, 0, c.width, c.height);
+      ok(c.toDataURL('image/webp', .8));
+    };
+    i.onerror = no; r.onload = () => { i.src = r.result; }; r.readAsDataURL(f);
+  });
+}
+async function addPh(f) { if (!f) return; const u = await cmp(f), b = [...S.bd].sort((a, c) => a.d < c.d ? -1 : 1).at(-1), id = Date.now(); await pput('v:' + id, { id, d: td(), w: b ? b.w : '', u }); S.pb = id; await sv(); await loadPh(); R(); }
+function pdc(id) { dlg('حذف الصورة؟<br><button class="r" style="margin-top:8px;width:100%" onclick="pdd(' + id + ')">نعم، احذف</button>'); }
+async function pdd(id) { await pdel('v:' + id); if (S.pa == id) S.pa = 0; if (S.pb == id) S.pb = 0; await sv(); await loadPh(); cl(); R(); }
+function VV() {
+  const A = PH.find(p => p.id == S.pa) || PH[0], B = PH.find(p => p.id == S.pb) || PH.at(-1);
+  const op = x => PH.map(p => `<option value="${p.id}" ${p === x ? 'selected' : ''}>${p.d}${p.w ? ' — ' + p.w + ' كجم' : ''}</option>`).join('');
+  let h = '';
+  if (PH.length > 1) {
+    const im = 'position:absolute;inset:0;width:100%;height:100%;object-fit:cover';
+    h = `<div class="row"><select onchange="S.pa=this.value;sv();R()">${op(A)}</select><select onchange="S.pb=this.value;sv();R()">${op(B)}</select></div><div dir="ltr" style="position:relative;aspect-ratio:3/4;overflow:hidden;border-radius:12px;margin-top:8px"><img src="${B.u}" style="${im}"><img id="sa" src="${A.u}" style="${im};clip-path:inset(0 50% 0 0)"><input type="range" min="0" max="100" value="50" oninput="sa.style.clipPath='inset(0 '+(100-this.value)+'% 0 0)'" style="position:absolute;bottom:8px;left:5%;width:90%;padding:0"></div><div class="row" style="margin-top:8px"><button class="s" onclick="pdc(${A.id})">حذف الأولى</button><button class="s" onclick="pdc(${B.id})">حذف الثانية</button></div>`;
+  } else if (PH.length) {
+    h = `<img src="${PH[0].u}" style="width:100%;border-radius:12px"><div class="m">أضف صورة ثانية لتفعيل المقارنة</div>`;
+  }
+  return `<div class="c"><h3>خزنة صور التطور ${ico('lock')}</h3><div class="m">الصور محفوظة محلياً على جهازك فقط ولا تغادره أبداً</div><button style="margin:8px 0;width:100%" onclick="pf.click()">+ إضافة صورة</button><input id="pf" type="file" accept="image/*" hidden onchange="addPh(this.files[0])">${h}</div>`;
+}
+
+// ========== 16. ANALYTICS & SVG ANIMATIONS ==========
+const INF = {
+  e: '1RM التقديري (Epley): وزن × (1 + عدات ÷ 30)',
+  t: 'TDEE: BMR (Mifflin-St Jeor) = 10×وزن + 6.25×طول − 5×عمر + 5',
+  f: 'US Navy: 495 ÷ (1.0324 − 0.19077×log10(خصر − رقبة) + 0.15456×log10(طول)) − 450',
+  v: 'الحجم = مجموع (وزن × عدات) لمجموعات العمل بدون التسخين',
+  m: 'المجموعات الفعلية الأسبوعية لكل عضلة (المدى الأمثل 10–20 مجموعة)'
+};
+const inf = k => dlg(INF[k]);
+function pl(n) { const a = []; for (let i = S.h.length - 1; i >= 0 && a.length < 3; i--) { const h = S.h[i]; if (h.dl) continue; const x = h.ex.find(y => y.n === n); if (x) a.push({ w: Math.max(...x.sets.map(s => s.w)), r: x.sets.reduce((b, s) => b + s.r, 0) }); } return a.length === 3 && a[0].w <= a[2].w && a[0].r <= a[2].r; }
+function MS() { const m = {}; S.h.forEach(h => { const k = Math.floor((Date.now() - new Date(h.date)) / 6048e5), d = Math.floor((Date.now() - new Date(h.date)) / 864e5); h.ex.forEach(x => { const u = MU[x.n]; if (!u) return; const o = m[u] = m[u] || { s: 0, l: 999 }; if (k < 1) o.s += x.sets.filter(s => s.t !== 'W').length; o.l = Math.min(o.l, d); }); }); return m; }
+const FR = [['الكتف',16,42,20,20],['الكتف',84,42,20,20],['الصدر',38,45,44,26],['البايسبس',12,64,12,32],['البايسبس',96,64,12,32],['الساعد',9,98,11,34],['الساعد',100,98,11,34],['الجذع',44,74,32,42],['الفخذ الأمامي',34,120,24,62],['الفخذ الأمامي',62,120,24,62],['السمانة',36,186,18,52],['السمانة',66,186,18,52]];
+const BK = [['الكتف الخلفي',16,42,20,20],['الكتف الخلفي',84,42,20,20],['الظهر',36,42,48,50],['الترايسبس',12,64,12,32],['الترايسبس',96,64,12,32],['الساعد',9,98,11,34],['الساعد',100,98,11,34],['الورك والخلفيات',36,96,48,26],['الفخذ الخلفي',34,124,24,58],['الفخذ الخلفي',62,124,24,58],['السمانة',36,186,18,52],['السمانة',66,186,18,52]];
+function VM() {
+  const st = MS(), c = m => { const o = st[m]; return !o ? '#334155' : o.l <= 1 ? '#F59E0B' : o.l <= 3 ? '#38BDF8' : '#10B981'; };
+  const b = a => a.map(([m, x, y, w, h]) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${Math.min(w, h) / 2.4}" fill="${c(m)}" onclick="mm('${m}')"/>`).join('');
+  return `<div class="c"><h3>خريطة العضلات <button class="s" style="min-height:28px;padding:2px 8px" onclick="inf('m')">i</button></h3><svg viewBox="0 0 250 250" style="width:100%;max-width:340px;display:block;margin:auto"><circle cx="60" cy="20" r="13" fill="#1E293B"/>${b(FR)}<g transform="translate(130,0)"><circle cx="60" cy="20" r="13" fill="#1E293B"/>${b(BK)}</g><text x="60" y="248" fill="#94A3B8" font-size="10" text-anchor="middle">أمامي</text><text x="190" y="248" fill="#94A3B8" font-size="10" text-anchor="middle">خلفي</text></svg><div class="m"><span class="dot" style="background:#F59E0B"></span> مجهدة · <span class="dot" style="background:#38BDF8"></span> استشفاء · <span class="dot" style="background:#10B981"></span> جاهزة · <span class="dot" style="background:#334155"></span> لم تُدرّب</div></div>`;
+}
+function mm(m) { const o = MS()[m], s = o ? o.s : 0; dlg(`<b>${m}</b><div class="m">آخر تمرين: ${!o ? 'لم يُسجَّل' : o.l === 0 ? 'اليوم' : 'منذ ' + o.l + ' يوم'}</div>مجموعات هذا الأسبوع: <b>${s}</b> / 10–20<div style="background:var(--bd);border-radius:6px;height:8px;margin-top:6px"><div style="width:${Math.min(100, s / 20 * 100)}%;height:8px;border-radius:6px;background:var(--em)"></div></div>`); }
+
+function VN() {
+  const wk = d => Math.floor((Date.now() - new Date(d)) / 6048e5);
+  const vols = Array(8).fill(0);
+  S.h.forEach(h => { const k = wk(h.date); if (k < 8) vols[7 - k] += h.ex.reduce((a, x) => x.ty === 't' ? a : a + x.sets.reduce((b, s) => b + (s.t !== 'W' ? s.w * s.r : 0), 0), 0); });
+  const mx = Math.max(1, ...vols);
+  const bars = vols.map((v, i) => `<rect x="${i * 36 + 8}" y="${88 - v / mx * 78}" width="26" height="${v / mx * 78}" rx="4" fill="#10B981"/><text x="${i * 36 + 21}" y="99" font-size="8" fill="#94A3B8" text-anchor="middle">${v ? Math.round(v / 1000) + 'k' : ''}</text>`).join('');
+  const names = [...new Set(T.flatMap(t => t.x.map(e => e.n)))], an = S.ax || names[0];
+  const ser = S.h.filter(h => !h.dl).map(h => { const x = h.ex.find(y => y.n === an); return x && x.ty !== 't' ? Math.max(0, ...x.sets.filter(s => s.t !== 'W' && s.w > 0).map(s => e1(s.w, s.r))) : 0; }).filter(v => v > 0);
+  let sp = '';
+  if (ser.length > 1) {
+    const lo = Math.min(...ser) - 1, hi = Math.max(...ser) + 1;
+    sp = `<svg viewBox="0 0 300 80" style="width:100%"><polyline fill="none" stroke="#10B981" stroke-width="2.5" points="${ser.map((v, i) => (10 + i * 280 / (ser.length - 1)) + ',' + (72 - (v - lo) / (hi - lo) * 64)).join(' ')}"/></svg><div class="m">آخر 1RM تقديري: <b>${ser.at(-1).toFixed(1)} كجم</b></div>`;
+  } else sp = '<div class="m">تحتاج جلستين على الأقل لرسم المنحنى</div>';
+  return `<h2>التحليلات</h2>${VM()}<div class="c"><h3>الحجم الأسبوعي (8 أسابيع) <button class="s" style="min-height:28px;padding:2px 8px" onclick="inf('v')">i</button></h3><svg viewBox="0 0 300 104" style="width:100%">${bars}</svg></div><div class="c"><h3>تطور الأداء</h3><select onchange="S.ax=this.value;R()">${names.map(n => `<option ${n === an ? 'selected' : ''}>${esc(n)}</option>`).join('')}</select>${sp}</div>`;
+}
+
+// Stick-figure Exercise Animations
+const kd = n => /Leg Curl|Leg Extension/i.test(n) ? 'lc' : /Curl/i.test(n) ? 'cu' : /Lateral|Reverse|Rear Delt|Face Pull/i.test(n) ? 'lr' : /Bench|Push-ups|Chest Dips|Pec Deck|Fly|Incline|Dumbbell Press/i.test(n) ? 'bp' : /Shoulder Press|Overhead Press|Arnold/i.test(n) ? 'op' : /Tricep|Skull|Pushdown|Dips/i.test(n) ? 'tx' : /Pulldown|Pull-ups|Chin|Dead Hang/i.test(n) ? 'pu' : /Row/i.test(n) ? 'ro' : /Squat|Leg Press|Lunge/i.test(n) ? 'sq' : /Deadlift|RDL|Hip Thrust|Good Morning|Pull-Through/i.test(n) ? 'hi' : /Crunch|Sit-up|Leg Raise|Rollout|Twist|Pallof|Woodchopper|Plank/i.test(n) ? 'co' : 'ca';
+const G = '#94A3B8', D2 = ['50,66 42,94', '50,66 58,94'];
+const PT = {
+  bp: [[17,68,17,68],['35,68 38,62 35,56','35,68 35,48 35,30'],['25,70 60,70','25,70 60,70'],['60,70 78,78 78,94','60,70 78,78 78,94'],['26,56 44,56','26,30 44,30',G]],
+  op: [[50,26,50,26],['50,34 50,66','50,34 50,66'],[D2[0],D2[0]],[D2[1],D2[1]],['50,40 34,44 34,32','50,40 38,26 40,10'],['50,40 66,44 66,32','50,40 62,26 60,10'],['28,32 72,32','32,10 68,10',G]],
+  tx: [[45,22,45,22],['45,30 45,62','45,30 45,62'],['45,62 40,94','45,62 40,94'],['45,62 52,94','45,62 52,94'],['45,36 52,50 62,42','45,36 52,50 54,72'],['66,10 62,42','66,10 54,72',G]],
+  lr: [[50,24,50,24],['50,32 50,66','50,32 50,66'],[D2[0],D2[0]],[D2[1],D2[1]],['50,40 40,56 38,72','50,40 30,40 10,40'],['50,40 60,56 62,72','50,40 70,40 90,40']],
+  pu: [[50,38,50,20],['50,46 50,76','50,30 50,60'],['50,76 44,96','50,60 44,80'],['50,76 56,96','50,60 56,80'],['50,48 40,28 38,12','50,32 36,20 38,12'],['50,48 60,28 62,12','50,32 64,20 62,12'],['18,12 82,12','18,12 82,12',G]],
+  ro: [[40,20,40,20],['40,28 40,62','40,28 40,62'],['40,62 62,66 62,92','40,62 62,66 62,92'],['42,36 62,40 82,42','42,36 50,52 60,46'],['82,42 96,42','60,46 96,42',G]],
+  cu: [[45,22,45,22],['45,30 45,62','45,30 45,62'],['45,62 40,94','45,62 40,94'],['45,62 52,94','45,62 52,94'],['45,36 46,54 48,72','45,36 46,54 60,44']],
+  lc: [[35,22,35,22],['35,30 35,62','35,30 35,62'],['35,62 62,62','35,62 62,62'],['62,62 64,90','62,62 90,60'],['35,38 48,52','35,38 48,52']],
+  sq: [[46,18,46,40],['45,26 45,58','44,48 36,76'],['45,58 47,76 45,94','36,76 60,76 46,94'],['38,26 52,26','38,48 52,48',G]],
+  hi: [[45,18,80,40],['45,26 45,58','72,44 40,56'],['45,58 46,76 45,94','40,56 42,76 42,94'],['45,34 46,50 47,66','72,44 72,62 70,78']],
+  ca: [[50,20,50,12],['50,28 50,58','50,20 50,50'],['50,58 44,88','50,50 44,80'],['50,58 56,88','50,50 56,80'],['50,34 42,48 42,64','50,26 42,40 42,56']],
+  co: [[16,76,24,52],['20,78 50,78','26,58 50,76'],['50,78 68,62 78,80','50,78 68,62 78,80']]
+};
+function anim(n, sz) {
+  const p = PT[kd(n)], [a, b, c, d] = p[0], T_ = 'dur="2.4s" repeatCount="indefinite"';
+  return `<svg viewBox="0 0 100 100" style="${sz}"><rect width="100" height="100" fill="#0B1220" rx="10"/><line x1="8" y1="96" x2="92" y2="96" stroke="#1E293B"/>${p.slice(1).map(([A, B, col]) => `<polyline points="${A}" fill="none" stroke="${col || '#10B981'}" stroke-width="${col ? 3 : 4.5}" stroke-linecap="round" stroke-linejoin="round"><animate attributeName="points" values="${A};${B};${A}" ${T_} keyTimes="0;.5;1" calcMode="spline" keySplines=".4 0 .2 1;.4 0 .2 1"/></polyline>`).join('')}<circle r="7" fill="#E5E7EB" cx="${a}" cy="${b}"><animate attributeName="cx" values="${a};${c};${a}" ${T_}/><animate attributeName="cy" values="${b};${d};${b}" ${T_}/></circle></svg>`;
+}
+function xi(n) {
+  const st = 'width:40px;height:40px;border-radius:8px;float:inline-start;margin-inline-end:8px;';
+  const a = `data-n="${esc(n)}" onclick="exm(this.dataset.n)"`;
+  return XI[n] ? `<img ${a} src="${XI[n]}" style="${st}object-fit:cover">` : `<span ${a} style="${st}display:inline-block;overflow:hidden">${anim(n, 'width:40px;height:40px')}</span>`;
+}
+function exm(n) {
+  _xn = n;
+  dlg(`<b dir="ltr">${esc(n)}</b><div class="m">${MU[n] || ''}</div><div style="width:100%;max-width:250px;aspect-ratio:1;margin:8px auto">${XI[n] ? `<img src="${XI[n]}" style="width:100%;border-radius:10px">` : anim(n, 'width:100%;height:100%')}</div><button style="width:100%" onclick="xf.click()">تغيير الصورة / GIF</button>${XI[n] ? '<button class="r" style="width:100%;margin-top:6px" onclick="pdel(\'x:\'+_xn).then(loadPh).then(()=>{cl();R()})">حذف الصورة</button>' : ''}<input id="xf" type="file" accept="image/*" hidden onchange="xs(this.files[0])">`);
+}
+async function xs(f) { if (!f) return; await pput('x:' + _xn, await cmp(f)); await loadPh(); cl(); R(); }
+
+// ========== 17. SMART ROUND TIMER (INTERVALS + PRESETS + PROGRESS) ==========
+let ft = null, fI = null;
+
+function setTimerPreset(w, r, n) {
+  S.rtCfg = { w, r, n }; sv();
+  const fw = document.getElementById('fw1'), fr = document.getElementById('fr1'), fn = document.getElementById('fn1');
+  if (fw) fw.value = w;
+  if (fr) fr.value = r;
+  if (fn) fn.value = n;
+  fx();
+}
+
+function updateRoundTimerDOM() {
+  const badge = document.getElementById('ft-ph'), timeEl = document.getElementById('fd'), rndEl = document.getElementById('ft-rn'), barEl = document.getElementById('ft-bar'), btnEl = document.getElementById('ft-btn');
+  if (!badge || !timeEl) return;
+  if (!ft) {
+    badge.textContent = 'جاهز للبدء'; badge.style.color = 'var(--m)';
+    timeEl.textContent = fm((S.rtCfg && S.rtCfg.w) || 180);
+    rndEl.textContent = `الإجمالي: ${(S.rtCfg && S.rtCfg.n) || 3} جولات`;
+    barEl.style.width = '0%'; barEl.style.background = 'var(--em)';
+    if (btnEl) btnEl.textContent = 'ابدأ الجولات';
+    return;
+  }
+  const map = { prep: ['استعد للانطلاق', '#38BDF8'], w: ['وقت العمل — انطلق!', 'var(--em)'], r: ['وقت الراحة — التقط أنفاسك', 'var(--a)'] };
+  const [label, col] = map[ft.ph] || ['جاهز', 'var(--em)'];
+  badge.textContent = ft.paused ? label + ' (متوقف مؤقتاً)' : label;
+  badge.style.color = col;
+  timeEl.textContent = fm(ft.l);
+  rndEl.textContent = ft.ph === 'prep' ? 'تحضير قبل الجولة 1' : `الجولة ${ft.r} من ${ft.n}`;
+  const pct = ft.tot > 0 ? Math.max(0, Math.min(100, ((ft.tot - ft.l) / ft.tot) * 100)) : 0;
+  barEl.style.width = pct + '%';
+  barEl.style.background = col;
+  if (btnEl) btnEl.textContent = ft.paused ? 'استئناف' : 'إيقاف مؤقت';
+}
+
+function fsToggle() {
+  if (ft) {
+    ft.paused = !ft.paused;
+    updateRoundTimerDOM();
+    return;
+  }
+  const w = Math.max(5, +(document.getElementById('fw1')?.value) || 60);
+  const r = Math.max(0, +(document.getElementById('fr1')?.value) || 30);
+  const n = Math.max(1, +(document.getElementById('fn1')?.value) || 3);
+  S.rtCfg = { w, r, n }; sv();
+  ft = { ph: 'prep', l: 5, tot: 5, r: 1, n, rs: r, w, paused: false };
+  beep(660, .15);
+  updateRoundTimerDOM();
+  clearInterval(fI);
+  fI = setInterval(() => {
+    if (!ft || ft.paused) return;
+    ft.l--;
+    if (ft.l > 0 && ft.l <= 3) beep(660, .1);
+    if (ft.l <= 0) {
+      if (ft.ph === 'prep') {
+        ft.ph = 'w'; ft.l = ft.w; ft.tot = ft.w; beep(1000, .35); vib(150);
+      } else if (ft.ph === 'w') {
+        if (ft.r >= ft.n) {
+          beep(1200, .6); vib([200, 100, 200]);
+          fx();
+          dlg('<b>أحسنت! أنهيت جميع الجولات ✓</b>');
+          return;
+        }
+        if (ft.rs > 0) { ft.ph = 'r'; ft.l = ft.rs; ft.tot = ft.rs; }
+        else { ft.r++; ft.ph = 'w'; ft.l = ft.w; ft.tot = ft.w; }
+        beep(880, .35); vib(180);
+      } else {
+        ft.r++; ft.ph = 'w'; ft.l = ft.w; ft.tot = ft.w; beep(1000, .35); vib(180);
+      }
+    }
+    updateRoundTimerDOM();
+  }, 1000);
+}
+
+function fx() {
+  clearInterval(fI); fI = null; ft = null;
+  updateRoundTimerDOM();
+}
+
+// ========== 18. TOOLS, SECURITY, BACKUP & DEVELOPER PROFILE ==========
+function devAvatarHTML(center = false) {
+  const src = DEV_AVATAR || DEV_DEFAULT.img;
+  const st = center ? 'margin:auto;' : '';
+  return `<img src="${esc(src)}" class="avatar" style="${st}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="avatar" style="${st}display:none">م</div>`;
+}
+
+function VO() {
+  const t = S.st || {}, b = (k, l) => `<button class="${t[k] === 0 ? 's' : 'g'}" onclick="tg('${k}')">${l}: ${t[k] === 0 ? 'إيقاف' : 'تشغيل'}</button>`;
+  const hasPin = !!localStorage.getItem('gym_pin_salt');
+  const dev = S.dev || DEV_DEFAULT;
+  const rc = S.rtCfg || { w: 180, r: 60, n: 3 };
+
+  return `
+    <h2>الأدوات والإعدادات</h2>
+    <div class="c">
+      <h3>التفضيلات وشاشة الذكر</h3>
+      <div class="row">${b('snd', 'الصوت')}${b('vb', 'الاهتزاز')}</div>
+      <div class="row" style="margin-top:8px">${b('dh', 'الذكر وقت الراحة')}${b('wl', 'إبقاء الشاشة')}</div>
+    </div>
+
+    <div class="c">
+      <h3>مؤقت الجولات الذكي</h3>
+      <div class="pill-row">
+        <button class="pill" onclick="setTimerPreset(20,10,8)">Tabata (20/10×8)</button>
+        <button class="pill" onclick="setTimerPreset(40,20,6)">HIIT (40/20×6)</button>
+        <button class="pill" onclick="setTimerPreset(180,60,3)">جولات 3د/1د (×3)</button>
+        <button class="pill" onclick="setTimerPreset(60,30,4)">ثبات (60/30×4)</button>
+      </div>
+      <div class="row" style="margin-top:6px">
+        <div class="field-box"><label for="fw1">مدة العمل (ثانية)</label><input id="fw1" type="number" value="${rc.w}" onchange="S.rtCfg.w=+this.value||60;sv();updateRoundTimerDOM()"></div>
+        <div class="field-box"><label for="fr1">مدة الراحة (ثانية)</label><input id="fr1" type="number" value="${rc.r}" onchange="S.rtCfg.r=+this.value||0;sv()"></div>
+        <div class="field-box"><label for="fn1">عدد الجولات</label><input id="fn1" type="number" value="${rc.n}" onchange="S.rtCfg.n=+this.value||1;sv();updateRoundTimerDOM()"></div>
+      </div>
+      <div class="timer-card">
+        <div id="ft-ph" style="font-size:13px;font-weight:700">جاهز للبدء</div>
+        <div class="big" id="fd" style="font-size:38px;margin:4px 0">${fm(rc.w)}</div>
+        <div class="m" id="ft-rn">الإجمالي: ${rc.n} جولات</div>
+        <div class="pbar"><div id="ft-bar"></div></div>
+      </div>
+      <div class="row">
+        <button id="ft-btn" onclick="fsToggle()">ابدأ الجولات</button>
+        <button class="s" onclick="fx()">إعادة ضبط</button>
+      </div>
+    </div>
+
+    <div class="c" style="border-color:rgba(16,185,129,.4)">
+      <h3>الأمان والخصوصية ${ico('lock')}</h3>
+      <div class="m">جميع سجلاتك وصورك مشفرة محلياً بتقنية AES-GCM 256-bit ولا تُرفع لأي خادم.</div>
+      <div class="row" style="margin-top:8px">
+        <button class="${hasPin ? 'g' : 's'}" onclick="setupPinModal()">${hasPin ? 'تغيير / إيقاف رمز PIN' : 'تفعيل قفل برمز PIN'}</button>
+        <button class="${t.tel === 0 ? 's' : 'o'}" onclick="tg('tel')">إحصائيات مجهولة: ${t.tel === 0 ? 'إيقاف' : 'تشغيل'}</button>
+      </div>
+    </div>
+
+    <div class="c">
+      <h3>حاسبة الطارات</h3>
+      <div class="row"><input id="pw" type="number" placeholder="الوزن الكلي"><select id="pb"><option>20</option><option>15</option><option>10</option></select><button onclick="pc()">احسب</button></div>
+      <div id="prr" style="margin-top:6px"></div>
+    </div>
+
+    <div class="c">
+      <h3>النسخ الاحتياطي</h3>
+      <div class="row"><button onclick="ex(1)">نسخة كاملة مع الصور</button><button class="s" onclick="ex(0)">بدون صور</button></div>
+      <div class="row" style="margin-top:6px"><button class="s" onclick="csv()">تصدير CSV</button><button class="s" onclick="im.click()">استيراد نسخة</button></div>
+      <input id="im" type="file" accept=".json" hidden onchange="imp(this.files[0])">
+      <div class="m" style="margin-top:4px">آخر نسخة: ${S.bk || 'لم تؤخذ بعد'}</div>
+    </div>
+
+    <div class="c">
+      <div style="display:flex;gap:14px;align-items:center">
+        ${devAvatarHTML(false)}
+        <div style="flex:1">
+          <div class="m" style="color:var(--em)">تم التطوير بواسطة</div>
+          <h3 style="font-size:19px;margin:2px 0">${esc(dev.name)}</h3>
+          <div class="m" dir="ltr" style="text-align:right">${esc(dev.role)}</div>
+        </div>
+      </div>
+      <p class="m" style="margin:10px 0;color:var(--t)">${esc(dev.bio)}</p>
+      <div class="row">
+        <a href="${esc(dev.link)}" target="_blank" rel="noopener" style="flex:2;text-decoration:none"><button style="width:100%">التواصل وزيارة الروابط</button></a>
+        <button class="s" style="flex:1" onclick="editDevModal()">تخصيص</button>
+      </div>
+    </div>`;
+}
+
+function showDevModal() {
+  const dev = S.dev || DEV_DEFAULT;
+  dlg(`
+    <div style="text-align:center">
+      ${devAvatarHTML(true)}
+      <div class="m" style="color:var(--em);margin-top:8px">تم التطوير بواسطة</div>
+      <h3 style="font-size:21px;margin:2px 0">${esc(dev.name)}</h3>
+      <div class="m" dir="ltr" style="margin-top:2px">${esc(dev.role)}</div>
+      <p class="m" style="color:var(--t);margin:10px 0">${esc(dev.bio)}</p>
+      <a href="${esc(dev.link)}" target="_blank" rel="noopener" style="text-decoration:none"><button style="width:100%">زيارة رابط مالك يوسف</button></a>
+    </div>
+  `);
+}
+
+function editDevModal() {
+  const dev = S.dev || DEV_DEFAULT;
+  dlg(`
+    <h3>تخصيص بطاقة المطوّر</h3>
+    <button class="s" style="width:100%;margin:6px 0" onclick="dav.click()">تغيير الصورة الدائرية من الجهاز</button>
+    <input id="dav" type="file" accept="image/*" hidden onchange="setDevAvatar(this.files[0])">
+    <input id="dn-in" placeholder="الاسم" value="${esc(dev.name)}" style="margin-top:6px">
+    <input id="dr-in" placeholder="الوصف المهني" dir="ltr" value="${esc(dev.role)}" style="margin-top:6px">
+    <input id="dl-in" placeholder="الرابط" dir="ltr" value="${esc(dev.link)}" style="margin-top:6px">
+    <input id="db-in" placeholder="نبذة مختصرة" value="${esc(dev.bio)}" style="margin-top:6px">
+    <button style="width:100%;margin-top:10px" onclick="saveDevModal()">حفظ التعديلات</button>
+  `);
+}
+function saveDevModal() {
+  S.dev = {
+    name: document.getElementById('dn-in').value.trim() || DEV_DEFAULT.name,
+    role: document.getElementById('dr-in').value.trim() || DEV_DEFAULT.role,
+    link: document.getElementById('dl-in').value.trim() || DEV_DEFAULT.link,
+    bio: document.getElementById('db-in').value.trim() || DEV_DEFAULT.bio,
+    img: DEV_DEFAULT.img
+  };
+  sv(); cl(); R();
+}
+async function setDevAvatar(f) {
+  if (!f) return;
+  DEV_AVATAR = await cmp(f);
+  await pput('d:avatar', DEV_AVATAR);
+  cl(); R();
+}
+
+function tg(k) { S.st = S.st || {}; S.st[k] = S.st[k] === 0 ? 1 : 0; sv(); R(); }
+
+// PIN Lock & Key Derivation
+function setupPinModal() {
+  const hasPin = !!localStorage.getItem('gym_pin_salt');
+  dlg(`
+    <h3>حماية التطبيق برمز PIN</h3>
+    <div class="m">يُستخدم الرمز لاشتقاق مفتاح تشفير AES-256 لحماية بياناتك على الجهاز.</div>
+    <input id="new-pin" type="password" inputmode="numeric" maxlength="8" placeholder="أدخل رمز PIN جديد (4-8 أرقام)" style="margin-top:8px">
+    <button style="width:100%;margin-top:8px" onclick="saveNewPin()">حفظ وتشفير البيانات</button>
+    ${hasPin ? '<button class="r" style="width:100%;margin-top:6px" onclick="removePin()">إلغاء قفل PIN</button>' : ''}
+  `);
+}
+async function saveNewPin() {
+  const pin = document.getElementById('new-pin').value.trim();
+  if (pin.length < 4) return dlg('أدخل 4 أرقام على الأقل');
+  const { key, salt } = await CRYPTO.derivePinKey(pin);
+  localStorage.setItem('gym_pin_salt', salt);
+  CRYPTO.key = key;
+  await sv();
+  cl(); R();
+  dlg('تم تفعيل التشفير برمز PIN بنجاح ✓');
+}
+async function removePin() {
+  localStorage.removeItem('gym_pin_salt');
+  CRYPTO.key = await CRYPTO.getDeviceKey();
+  await sv();
+  cl(); R();
+  dlg('تم إلغاء رمز PIN والعودة للتشفير التلقائي ✓');
+}
+async function unlockApp() {
+  const pin = document.getElementById('pin-in').value.trim();
+  const salt = localStorage.getItem('gym_pin_salt');
+  try {
+    const { key } = await CRYPTO.derivePinKey(pin, salt);
+    CRYPTO.key = key;
+    const loaded = await ld();
+    if (loaded === 'LOCKED' || !loaded) throw 0;
+    document.getElementById('lock-scr').style.display = 'none';
+    bootApp(loaded);
+  } catch (_) {
+    document.getElementById('pin-err').textContent = 'رمز PIN غير صحيح';
+  }
+}
+
+// Unified Download / Capacitor Share
+async function dl(n, t) {
+  const C = window.Capacitor;
+  if (C && C.isNativePlatform && C.isNativePlatform()) {
+    try {
+      const P = C.Plugins;
+      const r = await P.Filesystem.writeFile({ path: n, data: t, directory: 'CACHE', encoding: 'utf8' });
+      await P.Share.share({ title: n, url: r.uri, dialogTitle: 'حفظ النسخة الاحتياطية' });
+      return;
+    } catch (_) { dlg('تعذر مشاركة الملف'); return; }
+  }
+  const blob = new Blob([t], { type: 'application/json;charset=utf-8' });
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = n; a.click();
+}
+function ex(ph) {
+  S.bk = td(); sv();
+  const p = ph ? [...PH.map(x => ['v:' + x.id, x]), ...Object.entries(XI).map(([n, u]) => ['x:' + n, u])] : [];
+  dl('malik-gym-backup-' + td() + (ph ? '-full' : '') + '.json', JSON.stringify({ app: 'gym', v: 2, s: S, p }));
+  R();
+}
+function csv() {
+  dl('malik-gym-workouts.csv', ['date,workout,exercise,set,weight,reps', ...S.h.flatMap(h => h.ex.flatMap(x => x.sets.map((s, i) => [h.date, h.tpl, '"' + x.n + '"', i + 1, s.w, s.r].join(','))))].join('\n'));
+}
+async function imp(f) {
+  if (!f) return;
+  try {
+    const j = JSON.parse(await f.text()), s = j.app === 'gym' ? j.s : j;
+    if (!s || !Array.isArray(s.h)) throw 0;
+    S = { ...D0, ...s, dev: { ...DEV_DEFAULT } };
+    if (S.tp) T.splice(0, T.length, ...S.tp);
+    Object.assign(MU, S.mu || {});
+    await sv();
+    for (const [k, v] of j.p || []) await pput(k, v);
+    await loadPh(); R();
+    dlg('تم استيراد البيانات وتشفيرها محلياً ✓');
+  } catch (_) { dlg('ملف النسخة الاحتياطية غير صالح'); }
+}
+
+// ========== 19. ARABIC NUMERALS NORMALIZER & BOOT ==========
+document.addEventListener('input', e => {
+  const t = e.target;
+  if (t.tagName === 'INPUT' && t.type !== 'number' && /[\u0660-\u0669\u06f0-\u06f9]/.test(t.value)) {
+    t.value = t.value.replace(/[\u0660-\u0669]/g, c => c.charCodeAt(0) - 1632).replace(/[\u06f0-\u06f9]/g, c => c.charCodeAt(0) - 1776);
+  }
+}, true);
+
+async function bootApp(loadedState) {
+  S = { ...D0, ...(loadedState || {}) };
+  S.rtCfg = S.rtCfg || { w: 180, r: 60, n: 3 };
+  S.dev = { ...DEV_DEFAULT };
+  if (S.tp) T.splice(0, T.length, ...S.tp);
+  Object.assign(MU, S.mu || {});
+  try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch (_) {}
+  if (S.act) { act = S.act; act.pa = act.pa || act.hb || Date.now(); }
+  setInterval(() => { if (act && !act.pa) { act.hb = Date.now(); psv(); } }, 5000);
+  document.addEventListener('visibilitychange', () => { if (act && document.hidden && !act.pa) { act.hb = Date.now(); psv(); } });
+  await loadPh();
+  trackEvent('app_open');
+  R();
+}
+
+(async () => {
+  document.getElementById('lk-ico').innerHTML = ico('shield', 44);
+  if (localStorage.getItem('gym_pin_salt')) {
+    document.getElementById('lock-scr').style.display = 'flex';
+    return;
+  }
+  const initial = await ld();
+  if (initial === 'LOCKED') {
+    document.getElementById('lock-scr').style.display = 'flex';
+    return;
+  }
+  await bootApp(initial);
+})();
+</script>
+</body>
+</html>

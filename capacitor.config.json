@@ -1,0 +1,8 @@
+{
+  "appId": "com.malikgym.app",
+  "appName": "Malik GYM",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#0A0F1A"
+  }
+}
